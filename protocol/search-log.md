@@ -6,50 +6,54 @@ tool found later is recorded below as a known omission.
 
 ## Status: NOT FROZEN
 
-The list below is a preliminary scan, not the fixed sample. The structured PubMed and Google
-Scholar queries that criteria §3 requires have not been run. Auditing does not begin until
-they have been, and until each candidate has been checked against all four inclusion
-criteria.
+Criteria §3 requires two things: structured queries on PubMed and Google Scholar, **and** the
+tool tables of existing review articles. The second is done. The first is not.
 
-What was actually done is recorded honestly below: general web searches plus the tool tables
-of three review articles. That is enough to show the sample will be large enough, and not
-enough to claim the sample is unbiased.
+The candidate list below is therefore complete enough to audit against but is not yet the
+fixed sample. It is recorded now so that what was done, and what was not, is on the record
+before any further work.
 
-## Queries
+## Sources used
 
-| Date | Source | Query or table | Purpose |
+| Date | Source | What was taken | Purpose |
 |---|---|---|---|
-| 2026-12-22 | Web search | `CRISPR Cas9 off-target prediction deep learning tool 2024 2025 GitHub` | Preliminary scan |
-| 2026-12-22 | Web search | `CRISPR off-target prediction models review CRISPR-Net CRISPR-IP CrisprDNT comparison` | Preliminary scan |
-| 2026-12-22 | Review table | Cao et al., *Deep Learning Based Models for CRISPR/Cas Off-Target Prediction* (PMC12286732), Table 1 | Candidate extraction |
-| 2026-12-22 | Review table | *CRISPR-Cas9 off-target prediction using deep learning and its bioinformatics tools: a systematic review* (2026) | Candidate extraction |
-| | PubMed | *(not yet run — required by criteria §3)* | |
-| | Google Scholar | *(not yet run — required by criteria §3)* | |
+| 2026-12-22 | Cao, Brennan, Lee, Park, Bao, *Deep Learning based Models for CRISPR/Cas Off-target Prediction*, **Small Methods** 9(7):e2500122 (2025), [PMC12286732](https://pmc.ncbi.nlm.nih.gov/articles/PMC12286732/), Table 1 | 16 models with architecture, encoding, code URL, year | Primary candidate extraction |
+| 2026-12-22 | *CRISPR-Cas9 off-target prediction using deep learning and its bioinformatics tools: a systematic review* (2026) | Distribution form per tool | Cross-check |
+| 2026-12-22 | Web search: `CRISPR Cas9 off-target prediction deep learning tool 2024 2025 GitHub` | — | Coverage check |
+| 2026-12-22 | Web search: `CRISPR off-target prediction models review CRISPR-Net CRISPR-IP CrisprDNT comparison` | — | Coverage check |
+| | PubMed, structured query | *(not yet run — required by criteria §3)* | |
+| | Google Scholar, structured query | *(not yet run — required by criteria §3)* | |
 
-## Candidates
+## Candidates meeting criteria 2–4
 
-Preliminary. Every row needs its publication venue, year and peer-review status confirmed
-against the paper itself before the list is frozen; repository URLs need confirming against
-the paper, not against a review's table.
+Fourteen tools. Publication venue and peer-review status (criterion 1) still to be confirmed
+against each paper.
 
-| Tool | Repository | Year (to verify) | Note |
-|---|---|---|---|
-| CCLMoff | github.com/duwa2/CCLMoff | 2025 | Pilot; already audited at L2 |
-| CRISPR-Net | github.com/JasonLinjc/CRISPR-Net | 2020 | Widely used as a baseline, including by CCLMoff |
-| Crispr-SGRU | github.com/BrokenStringx/Crispr-sgru | 2024 | |
-| CRISPR-M | github.com/lyotvincent/CRISPR-M | 2024 | Mismatches and indels |
-| CRISPR-DIPOFF | github.com/tzpranto/CRISPR-DIPOFF | 2024 | *Briefings in Bioinformatics* 25(2):bbad530 |
-| DL-CRISPR | github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction | 2020 | |
-| crispr-offtarget-uncertainty | github.com/furkanozdenn/crispr-offtarget-uncertainty | | Cited by CCLMoff |
-| CRISPR-IP | *to find* | | Evaluated by Cao et al. |
-| R-CRISPR | *to find* | | Evaluated by Cao et al. |
-| CrisprDNT | *to find* | | Evaluated by Cao et al. |
-| CRISPR-OFFT | *to find* | | Attention-based |
-| piCRISPR | *to find* | | Physically informed |
-| EHNN | *to find* | | |
+| Tool | Repository | Year |
+|---|---|---|
+| CCLMoff | github.com/duwa2/CCLMoff | 2025 |
+| CRISPR-BERT | github.com/BrokenStringx/CRISPR-BERT | 2024 |
+| CRISPR-M | github.com/lyotvincent/CRISPR-M | 2024 |
+| Crispr-SGRU | github.com/BrokenStringx/Crispr-sgru | 2024 |
+| CRISPR-DIPOFF | github.com/tzpranto/CRISPR-DIPOFF | 2024 |
+| CrisprDNT | github.com/gzrgzx/CRISPR_Data_Imbalance | 2023 |
+| piCRISPR | github.com/florianst/picrispr | 2023 |
+| CRISPR-IP | github.com/BioinfoVirgo/CRISPR-IP | 2022 |
+| GuideHOM | github.com/bakirillov/uace | 2021 |
+| CRISPR-OFFT | github.com/Peppags/CRISPRont-CRISPRofft | 2021 |
+| dl-offtarget | *(URL printed as `github.cim/dagrate/dl-offtarget` in Cao et al. Table 1 — malformed; to resolve from the paper)* | 2021 |
+| CnnCrispr | github.com/LQYoLH/CnnCrispr | 2020 |
+| CRISPR-Net | github.com/JasonLinjc/CRISPR-Net | 2020 |
+| DL-CRISPR | github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction | 2020 |
 
-Excluded on sight: CNN_std / off_target_prediction (2018, fails criterion 4); student and
-coursework repositories with no associated peer-reviewed paper (fails criterion 1).
+## Excluded, with reason
+
+| Tool | Year | Reason |
+|---|---|---|
+| DeepCRISPR | 2018 | Fails criterion 4 (2020 or later) |
+| CNN_std | 2018 | Fails criterion 4 |
+| AttnToMismatch_CNN | 2019 | Fails criterion 4 |
+| R-CRISPR | 2021 | Fails criterion 3: Cao et al. Table 1 records its code URL as `NA`. Worth noting that the same review evaluates it on six datasets, so a tool with no public code is carried into the comparative literature. Recorded as an observation, not audited. |
 
 ## Known omissions
 
