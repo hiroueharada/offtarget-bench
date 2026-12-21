@@ -2,7 +2,8 @@ tool: CCLMoff
 paper_doi: 10.1038/s42003-025-08275-6
 repository: https://github.com/duwa2/CCLMoff
 commit_audited: 77d7acd
-audited_on: 2026-12-21
+deposit_doi: 10.6084/m9.figshare.27080566.v2
+audited_on: 2026-12-22
 
 level_reached: L2
 
@@ -23,21 +24,26 @@ levels:
       train.py, inference.py, main.py, models/, checkpoints/, data/ and Dockerfile are
       referenced by the documentation but absent.
   L3:
-    status: undetermined
+    status: fail
     codes: [W2]
     note: >-
-      Two independent third-party reports (issues #3 and #4) state that the distributed
-      checkpoint does not match the published architecture. Not verified by this audit;
-      the checkpoint was not downloaded.
+      Verified directly. CCLMoff_V1.ckpt (md5 80b311715969524a3972ab75928f3969, matching
+      the deposit's published md5) holds 541 keys belonging to an encoder-decoder de novo
+      peptide sequencing model, not to ProtRNA. None of rna_model, dense1 or dense2 is
+      present. See notes.md for the evidence.
   L4:
-    status: fail
-    codes: [T1]
-    note: Evaluation data referenced by run_inference.sh is not distributed.
+    status: undetermined
+    codes: [LIC]
+    note: >-
+      Not reachable: levels are cumulative and L3 failed. The evaluation data IS
+      distributed (09212024_CCLMoff_dataset.csv on the same deposit, genuine GUIDE-seq
+      off-target records), so T1 does not apply; an earlier draft of this record wrongly
+      cited it. The deposit states no licence, so LIC applies to the data and weights.
   L5: {status: undetermined, note: Not attempted; blocked at L3.}
 
 hands_on_minutes:
   l0_l2: 95
-  l3_l4: 0
+  l3_l4: 40
 
-license: MIT
+license: MIT (repository); none stated (Figshare deposit)
 upstream_report: https://github.com/duwa2/CCLMoff/issues/4
