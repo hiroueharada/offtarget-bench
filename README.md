@@ -25,7 +25,7 @@ checkout. The rules were fixed before any tool was audited.
 - `analysis/aggregate.py` — generates the figures the paper reports from those records.
 
 ```bash
-pip install pyyaml
+pip install -r requirements.txt
 python analysis/aggregate.py
 ```
 
