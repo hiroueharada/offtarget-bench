@@ -1,0 +1,26 @@
+# Copy to audits/<tool>/audit.yml. Field meanings: protocol/criteria.md §9.
+tool:
+paper_doi:
+repository:
+commit_audited:
+audited_on:            # YYYY-MM-DD
+
+level_reached:         # L0 | L1 | L2 | L3 | L4 | L5
+
+levels:
+  L0: {status: }       # pass | fail | undetermined
+  L1: {status: }
+  L2: {status: }
+  L3: {status: }
+  L4: {status: }
+  L5: {status: }
+
+# status: fail      -> codes: [...]   (criteria.md §5)
+# status: undetermined -> note: why it is neither confirmed nor refuted here
+
+hands_on_minutes:
+  l0_l2:
+  l3_l4:
+
+license:
+upstream_report:       # issue or PR URL, if a defect was reported

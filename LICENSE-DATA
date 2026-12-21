@@ -1,0 +1,9 @@
+The audit records in audits/, the protocol in protocol/, and the documentation in this
+repository are released under CC0 1.0 Universal (Public Domain Dedication).
+
+To the extent possible under law, the authors have waived all copyright and related or
+neighbouring rights to this material.
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Code in analysis/ and .github/ is licensed separately under the MIT Licence; see LICENSE.

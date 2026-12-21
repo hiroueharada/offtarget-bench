@@ -1,0 +1,43 @@
+tool: CCLMoff
+paper_doi: 10.1038/s42003-025-08275-6
+repository: https://github.com/duwa2/CCLMoff
+commit_audited: 77d7acd
+audited_on: 2026-12-21
+
+level_reached: L2
+
+levels:
+  L0: {status: pass}
+  L1:
+    status: fail
+    codes: [D1, D2]
+    note: >-
+      rna-fm is imported but declared in neither requirement.txt nor environment.yml.
+      The documented install command names requirements.txt; the file is requirement.txt.
+  L2:
+    status: fail
+    codes: [P1, P2, S1, S2]
+    note: >-
+      my_model.py imports rnafm.fm after sys.path.append("/mnt/"); the published package
+      installs as fm. The loader esm1b_rna_t12 was renamed upstream to rna_fm_t12.
+      train.py, inference.py, main.py, models/, checkpoints/, data/ and Dockerfile are
+      referenced by the documentation but absent.
+  L3:
+    status: undetermined
+    codes: [W2]
+    note: >-
+      Two independent third-party reports (issues #3 and #4) state that the distributed
+      checkpoint does not match the published architecture. Not verified by this audit;
+      the checkpoint was not downloaded.
+  L4:
+    status: fail
+    codes: [T1]
+    note: Evaluation data referenced by run_inference.sh is not distributed.
+  L5: {status: undetermined, note: Not attempted; blocked at L3.}
+
+hands_on_minutes:
+  l0_l2: 95
+  l3_l4: 0
+
+license: MIT
+upstream_report: https://github.com/duwa2/CCLMoff/issues/4

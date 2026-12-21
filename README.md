@@ -1,0 +1,62 @@
+# offtarget-bench
+
+A reproducibility audit of published CRISPR/Cas off-target prediction tools.
+
+The question is not which tool predicts best. It is whether a published tool can be
+reproduced at all from the artifacts its paper points to — installed, loaded, run with its
+own distributed weights, and checked against its own reported numbers.
+
+**Scope boundaries.** This project works in silico only. It does not conduct, advise on or
+describe genome editing in humans, and makes no clinical recommendation. A prediction
+model's output is a ranking of sites that need experimental verification, never evidence of
+safety; every artifact here states that.
+
+## How it works
+
+Each tool gets a level from L0 (artifacts retrievable) to L5 (generalises to independent
+data), a set of failure-mode codes, and a time-budgeted audit run in CI from a clean
+checkout. The rules were fixed before any tool was audited.
+
+- `protocol/criteria.md` — inclusion criteria, levels, failure modes, time budget,
+  tolerances. Frozen; amendments are logged in it. Japanese translation in
+  `protocol/criteria.ja.md`.
+- `protocol/search-log.md` — the queries that fixed the tool list.
+- `audits/<tool>/audit.yml` — one machine-readable record per tool.
+- `analysis/aggregate.py` — generates the figures the paper reports from those records.
+
+```bash
+pip install pyyaml
+python analysis/aggregate.py
+```
+
+## Status
+
+| Tool | Level reached | Record |
+|---|---|---|
+| CCLMoff | L2 | [audits/cclmoff](audits/cclmoff/audit.yml) |
+
+The tool list is not yet fixed. Auditing starts once `protocol/search-log.md` is filled and
+the list is frozen.
+
+## Relation to prior work
+
+Mangul et al. (2019, *PLoS Biology* 17(6):e3000333) tested installability of 98 omics tools,
+confirming success as "runs without error on an example dataset". Xu et al. (2026,
+arXiv:2603.22018) compare paper text against code semantically, without installing or running
+anything. Neither checks whether the distributed weights load into the published architecture,
+or whether reported metrics reproduce. That is what L3 and L4 are for.
+
+L0–L2 definitions and the 2-hour budget match Mangul et al. so installability figures stay
+comparable.
+
+## Reporting defects upstream
+
+Defects are reported to the tool's maintainers before being used as material, and authors are
+notified at least 14 days before publication (`protocol/criteria.md` §10). The same protocol
+applies to code this project publishes.
+
+## Licence
+
+Code (`analysis/`, workflows): MIT, see `LICENSE`.
+Audit records, protocol and documentation (`audits/`, `protocol/`, `README.md`): CC0 1.0, see
+`LICENSE-DATA`.
