@@ -1,8 +1,8 @@
 # Audit protocol — criteria
 
 **Status:** frozen
-**Version:** 1.0
-**Frozen on:** 2026-12-21
+**Version:** 1.1
+**Frozen on:** 2026-12-21 (amended 2026-12-22, section 11)
 **Applies to:** all tools audited in `audits/`
 
 This document fixes the rules before any tool is audited. Amendments are recorded in
@@ -124,6 +124,9 @@ The auditor does not patch the tool to get further. Defects found are reported u
   locally, and the environment and reason are recorded in `audits/<tool>/notes.md`.
 - Weights themselves are never committed. For L3, commit the `state_dict` key list and
   tensor shapes only.
+- Before inspecting a downloaded artifact, verify its checksum against the one the deposit
+  publishes, and record both in the audit notes. Without this the audit cannot claim to have
+  examined the distributed artifact rather than a corrupted or substituted copy.
 
 ## 8. Tolerance at L4
 
@@ -146,19 +149,23 @@ paper are generated, never typed by hand.
 tool: CCLMoff
 paper_doi: 10.1038/s42003-025-08275-6
 repository: https://github.com/duwa2/CCLMoff
+deposit_doi: 10.6084/m9.figshare.27080566.v2
 commit_audited: 77d7acd
-audited_on: 2026-12-21
+audited_on: 2026-12-22
 level_reached: L2
 levels:
   L0: {status: pass}
   L1: {status: fail, codes: [D1, D2]}
   L2: {status: fail, codes: [P1, P2, S1, S2]}
-  L3: {status: undetermined, codes: [W2], note: reported by third parties, not verified here}
-  L4: {status: fail, codes: [T1]}
+  L3: {status: fail, codes: [W2], note: checkpoint holds a different model; md5 verified}
+  L4: {status: undetermined, codes: [LIC], note: not reachable, L3 failed}
 hands_on_minutes: {l0_l2: 95, l3_l4: 0}
 license: MIT
 upstream_report: https://github.com/duwa2/CCLMoff/issues/4
 ```
+
+`deposit_doi` is required whenever weights or data are distributed separately from the
+repository, because the repository commit does not identify them.
 
 `status` is one of `pass`, `fail`, `undetermined`. `undetermined` is used for a level neither
 confirmed nor refuted by this audit, including anything known only from third-party reports.
@@ -182,3 +189,4 @@ A third-party report is never recorded as our own finding.
 | Version | Date | Change | Reason |
 |---|---|---|---|
 | 1.0 | 2026-12-21 | Initial freeze | — |
+| 1.1 | 2026-12-22 | Section 7: require checksum verification against the deposit's published value before inspecting a downloaded artifact. Section 9: `deposit_doi` becomes a required field where weights or data are distributed separately. | Both arose in the CCLMoff pilot. The checksum is what lets the audit state it examined the distributed artifact itself; the repository commit does not identify a separately deposited checkpoint. Neither changes any level definition, threshold or budget, so no earlier record needs re-examining. |

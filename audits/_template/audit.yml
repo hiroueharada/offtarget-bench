@@ -2,6 +2,7 @@
 tool:
 paper_doi:
 repository:
+deposit_doi:           # required where weights or data are distributed separately
 commit_audited:
 audited_on:            # YYYY-MM-DD
 

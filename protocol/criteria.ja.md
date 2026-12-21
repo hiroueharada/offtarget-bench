@@ -1,8 +1,8 @@
 # 監査プロトコル ― 基準
 
 **状態：** 凍結
-**版：** 1.0
-**凍結日：** 2026-12-21
+**版：** 1.1
+**凍結日：** 2026-12-21（2026-12-22 改訂、第11節）
 **適用範囲：** `audits/` 配下で監査するすべてのツール
 
 本書は、どのツールにも着手する前に規則を固定するものである。改訂は第11節に日付と理由を
@@ -117,6 +117,9 @@ L0〜L2 は Mangul ら（2019, PLoS Biology 17(6):e3000333、オミクス系98�
   環境と理由を `audits/<tool>/notes.md` に記録する
 - 重みそのものはリポジトリに入れない。L3 では `state_dict` のキー一覧とテンソル形状のみを
   コミットする
+- ダウンロードした成果物を検査する前に、配布元が公開しているチェックサムと照合し、両者を
+  監査ノートに記録する。これを欠くと、破損または差し替えられた複製ではなく配布物そのものを
+  検査した、と主張できない
 
 ## 8. L4 の許容誤差
 
@@ -137,19 +140,23 @@ L0〜L2 は Mangul ら（2019, PLoS Biology 17(6):e3000333、オミクス系98�
 tool: CCLMoff
 paper_doi: 10.1038/s42003-025-08275-6
 repository: https://github.com/duwa2/CCLMoff
+deposit_doi: 10.6084/m9.figshare.27080566.v2
 commit_audited: 77d7acd
-audited_on: 2026-12-21
+audited_on: 2026-12-22
 level_reached: L2
 levels:
   L0: {status: pass}
   L1: {status: fail, codes: [D1, D2]}
   L2: {status: fail, codes: [P1, P2, S1, S2]}
-  L3: {status: undetermined, codes: [W2], note: 第三者の報告であり、こちらでは未検証}
-  L4: {status: fail, codes: [T1]}
+  L3: {status: fail, codes: [W2], note: 別モデルの重み。md5 照合済み}
+  L4: {status: undetermined, codes: [LIC], note: L3 失敗のため到達不能}
 hands_on_minutes: {l0_l2: 95, l3_l4: 0}
 license: MIT
 upstream_report: https://github.com/duwa2/CCLMoff/issues/4
 ```
+
+重みやデータがリポジトリとは別に配布されている場合、`deposit_doi` を必須とする。リポジトリの
+コミットはそれらを特定しないためである。
 
 `status` は `pass`、`fail`、`undetermined` のいずれか。`undetermined` は、本監査が確認も
 反証もしていない段階に使う。第三者の報告でしか知らないものも含む。**他者の報告を自分の所見
@@ -173,3 +180,4 @@ upstream_report: https://github.com/duwa2/CCLMoff/issues/4
 | 版 | 日付 | 変更 | 理由 |
 |---|---|---|---|
 | 1.0 | 2026-12-21 | 初回凍結 | ― |
+| 1.1 | 2026-12-22 | 第7節：ダウンロードした成果物の検査前に、配布元公開のチェックサムとの照合を必須とする。第9節：重みやデータが別配布の場合、`deposit_doi` を必須フィールドとする。 | いずれも CCLMoff のパイロットで生じた。チェックサムは「配布物そのものを検査した」と述べるための根拠であり、リポジトリのコミットは別配布のチェックポイントを特定しない。段階定義・しきい値・時間予算のいずれも変更しないため、先行する記録の再検討は不要。 |
