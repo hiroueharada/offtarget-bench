@@ -50,6 +50,13 @@ arXiv:2603.22018) compare paper text against code semantically, without installi
 anything. Neither checks whether the distributed weights load into the published architecture,
 or whether reported metrics reproduce. That is what L3 and L4 are for.
 
+Cao et al. (*Deep Learning Based Models for CRISPR/Cas Off-Target Prediction*) evaluate six of
+these models — CRISPR-Net, CRISPR-IP, R-CRISPR, CRISPR-M, CrisprDNT and Crispr-SGRU — on six
+public datasets. That is a performance comparison: it reports how well the models predict,
+not whether a reader can reproduce them from the published artifacts. The two questions come
+apart, and where a comparison reports results for a tool we cannot run, that gap is itself a
+finding worth recording.
+
 L0–L2 definitions and the 2-hour budget match Mangul et al. so installability figures stay
 comparable.
 
