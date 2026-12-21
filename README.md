@@ -23,10 +23,14 @@ checkout. The rules were fixed before any tool was audited.
 - `protocol/search-log.md` — the queries that fixed the tool list.
 - `audits/<tool>/audit.yml` — one machine-readable record per tool.
 - `analysis/aggregate.py` — generates the figures the paper reports from those records.
+- `analysis/inspect_checkpoint.py` — reports a published checkpoint's `state_dict` keys, for
+  L3. Works without PyTorch by disassembling the archive's pickle, so it reads a checkpoint
+  without executing it.
 
 ```bash
 pip install -r requirements.txt
 python analysis/aggregate.py
+python analysis/inspect_checkpoint.py path/to/model.ckpt --expect rna_model --expect dense1
 ```
 
 ## Status
