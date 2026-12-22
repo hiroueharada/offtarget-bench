@@ -8,10 +8,12 @@ tool found later is recorded below as a known omission.
 
 Criteria §3 requires structured queries on PubMed and Google Scholar **and** the tool tables
 of existing review articles. Review tables: done. PubMed: run, 72 records, **all 72 screened
-on title**. Google Scholar: not run — the one outstanding requirement.
+on title**. Google Scholar: run 2026-12-23, three queries, 107 records returned in all.
 
-Also outstanding: confirming criterion 1, and criterion 3, for every candidate against its
-own paper rather than against a review's table. See the correction on R-CRISPR below.
+Outstanding: screening those 107 on title; confirming criterion 1, and criterion 3, for
+every candidate against its own paper rather than against a review's table (see the
+correction on R-CRISPR below); and extracting the tool table of Sherkatghanad et al. 2023 as
+a second, independent cross-check on the candidate list.
 
 ## Sources used
 
@@ -22,7 +24,48 @@ own paper rather than against a review's table. See the correction on R-CRISPR b
 | 2026-12-22 | Web search: `CRISPR Cas9 off-target prediction deep learning tool 2024 2025 GitHub` | — | Coverage check |
 | 2026-12-22 | Web search: `CRISPR off-target prediction models review CRISPR-Net CRISPR-IP CrisprDNT comparison` | — | Coverage check |
 | 2026-12-22 | PubMed, structured query (below) | 72 records; all 72 screened on title | Primary search |
-| | Google Scholar, structured query | *(not yet run — required by criteria §3)* | |
+| 2026-12-23 | Google Scholar, structured queries (below) | 107 records in all; screening outstanding | Primary search |
+| 2026-12-23 | Sherkatghanad, Abdar, Charlier et al., *Using traditional machine learning and deep learning methods for on- and off-target prediction in CRISPR/Cas9: a review*, **Briefings in Bioinformatics** (2023) | *(table not yet extracted)* | Second independent cross-check on the candidate list |
+
+### Google Scholar queries as run, 2026-12-23
+
+The query specified alongside the PubMed one was run first and returned about 15,000
+records. Scholar matches on full text, including reference lists, so any paper citing an
+off-target predictor is returned. At that breadth the result is not a screening frame, and
+it is recorded here as run and not usable rather than omitted.
+
+```
+("CRISPR" AND "off-target") AND ("prediction" OR "predictor")
+  AND ("deep learning" OR "machine learning" OR "neural network")
+```
+→ about 15,000 records. Not screened; see above.
+
+Scholar's title operator gives a frame comparable in size to the PubMed search. Criteria §3
+fixes the procedure — structured queries on PubMed and Scholar, plus review tables — and
+records query strings here rather than in the frozen document, so narrowing the string is
+not an amendment to the protocol. Both attempts are recorded.
+
+| Query | Records |
+|---|---|
+| `allintitle: CRISPR off-target prediction` | about 100 |
+| `allintitle: CRISPR off-target predictor` | 0 |
+| `allintitle: sgRNA off-target prediction` | 7 |
+
+Screening of these 107 on title is outstanding.
+
+**Found on the first page and absent from the candidate list:** CRISOT — Chen, Chuai, Zhang,
+Tang, Duan et al., *Genome-wide CRISPR off-target prediction and optimization using RNA-DNA
+interaction fingerprints*, **Nature Communications** (2023), 110 citations at the date of
+search. The PubMed query did not return it. This is the first tool the Scholar requirement
+has added that the PubMed search and the review tables both missed, and it is the reason
+criteria §3 requires both.
+
+Also returned and **excluded under criterion 4** (2020 or later): Listgarten et al.,
+*Prediction of off-target activities for the end-to-end design of CRISPR guide RNAs*, Nature
+Biomedical Engineering (2018), 463 citations; Lin & Wong, Bioinformatics (2018), 253
+citations; CROP-IT, Nucleic Acids Research (2015), 288 citations. These are the three most
+cited papers the search returns. The 2020 bound was fixed before any search was run and is
+not revisited here; it is recorded so a reader can see what the bound costs.
 
 ### PubMed query as run, 2026-12-22
 
