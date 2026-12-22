@@ -7,11 +7,11 @@ tool found later is recorded below as a known omission.
 ## Status: NOT FROZEN
 
 Criteria §3 requires structured queries on PubMed and Google Scholar **and** the tool tables
-of existing review articles. Review tables: done. PubMed: run, 72 records returned, of which
-the first 39 by publication date have been screened on title. Google Scholar: not run.
+of existing review articles. Review tables: done. PubMed: run, 72 records, **all 72 screened
+on title**. Google Scholar: not run — the one outstanding requirement.
 
-Screening of the remaining 33 records, and confirmation of criterion 1 for every candidate
-against its own paper, must finish before the list is frozen.
+Also outstanding: confirming criterion 1, and criterion 3, for every candidate against its
+own paper rather than against a review's table. See the correction on R-CRISPR below.
 
 ## Sources used
 
@@ -21,7 +21,7 @@ against its own paper, must finish before the list is frozen.
 | 2026-12-22 | *CRISPR-Cas9 off-target prediction using deep learning and its bioinformatics tools: a systematic review* (2026) | Distribution form per tool | Cross-check |
 | 2026-12-22 | Web search: `CRISPR Cas9 off-target prediction deep learning tool 2024 2025 GitHub` | — | Coverage check |
 | 2026-12-22 | Web search: `CRISPR off-target prediction models review CRISPR-Net CRISPR-IP CrisprDNT comparison` | — | Coverage check |
-| 2026-12-22 | PubMed, structured query (below) | 72 records; 39 screened on title | Primary search |
+| 2026-12-22 | PubMed, structured query (below) | 72 records; all 72 screened on title | Primary search |
 | | Google Scholar, structured query | *(not yet run — required by criteria §3)* | |
 
 ### PubMed query as run, 2026-12-22
@@ -34,7 +34,7 @@ AND ("deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract]
 AND 2020:2026[dp]
 ```
 
-72 records. Sorted by publication date; the 39 most recent screened on title so far.
+72 records. Sorted by publication date; all screened on title.
 
 ## Candidates added by the PubMed search
 
@@ -54,6 +54,39 @@ yet located; criterion 3 unconfirmed for all of them.
 
 The sample will therefore exceed the 10–15 target of criteria §2. Narrowing it is a decision
 to be recorded here before freezing, not made silently during auditing.
+
+Further candidates from the older half of the results, each to be matched to a repository:
+
+| Tool / paper | Journal | PMID |
+|---|---|---|
+| Luo Y, et al. Interpretable off-target prediction using BERT | *Comput Biol Med* 2024 | 38199209 |
+| Yang Y, et al. Hybrid neural network for mismatches and indels | *Comput Struct Biotechnol J* 2023 | 37867973 |
+| Vinodkumar PK, et al. Graph convolution network | *Entropy (Basel)* 2021 | 34069050 |
+| Zhang G, et al. Attention-based CNN | *Comput Struct Biotechnol J* 2021 | 33841753 |
+| Kirillov B, et al. Deep kernel learning, Cas9 and Cas12a | *Nucleic Acids Res* 2022 | 34791389 |
+| Zhang ZR, et al. Effective use of sequence information | *Comput Struct Biotechnol J* 2022 | 35140885 |
+
+### Correction: R-CRISPR
+
+R-CRISPR was excluded above on criterion 3, on the strength of Cao et al.'s table recording
+its code URL as `NA`. The PubMed search returns its paper directly: Niu R, et al.,
+*Genes (Basel)* 2021, PMID 34946828. Criteria §10 and the protocol's own logic require
+checking the paper itself, not a review's summary of it. **The exclusion is provisional until
+that is done.** Recorded here rather than quietly fixed.
+
+### Related work found by the search, not candidates
+
+Three papers ask adjacent questions and must be cited so this project's contribution is
+stated against them, not over them.
+
+| Paper | Journal | PMID | What it does |
+|---|---|---|---|
+| Kaufmann MM, et al. Systematic benchmarking of 14 tools | *Hum Gene Ther* 2026 | 42503868 | Predictive performance on 3,827 deep-sequenced sites; limits for preclinical use |
+| Zhang G, et al. Benchmarking deep learning methods for on- and off-target activities | *Brief Bioinform* 2023 | 37775147 | Performance comparison |
+| Yaish O, et al. Systematic evaluation of data processing and problem formulation | *Brief Bioinform* 2022 | 35595297 | How the prediction problem is posed and the data prepared |
+
+All three evaluate tools they could run. None asks whether the published artifacts permit
+the evaluation.
 
 One screened record is marked **Retracted** (Basarali MK, et al. *Funct Integr Genomics*
 2025, PMID 41136797). Not a tool paper, so not a candidate; recorded as an observation about
