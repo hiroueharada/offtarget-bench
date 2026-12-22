@@ -1,13 +1,24 @@
 # Audit protocol — criteria
 
-**Status:** frozen
-**Version:** 1.2
-**Frozen on:** 2026-12-21 (amended 2026-12-22, section 11)
-**Applies to:** all tools audited in `audits/`
+**Status:** design draft — NOT frozen
+**Version:** 0.3
+**Applies to:** nothing yet. No tool has been audited under a frozen protocol.
 
-This document fixes the rules before any tool is audited. Amendments are recorded in
-section 11 with a date and a reason, and the version is incremented. Criteria are never
-changed silently, and never in response to a result we did not like.
+This document is still being designed. It was declared frozen on 2026-12-21 and amended
+three times in three days, which is what a protocol frozen before it was ready looks like.
+Rather than carry those amendments forward as though the design had held, the freeze is
+withdrawn and the document returns to a design draft.
+
+It will be frozen once, when the tool list is complete, and registered then. After that,
+amendments are recorded in section 11 with a date and a reason, the version is incremented,
+and criteria are never changed silently or in response to a result we did not like. Section
+11 now records the design history up to the freeze; it becomes an amendments log at the
+freeze and not before.
+
+The audit in `audits/cclmoff/` was run during this design period. It is a pilot: it is what
+showed that L3 belongs in scope, that artifact checksums must be recorded in fields, and
+that the search needed Google Scholar as well as PubMed. It is reported as a pilot and is
+not part of any sample.
 
 Written in English because it is the document reviewers will read and the paper will cite.
 `criteria.ja.md` is a Japanese translation kept in step with this file; where they differ,
@@ -37,10 +48,27 @@ A tool is included only if all four hold.
 1. Published as a peer-reviewed paper. Preprints alone are excluded.
 2. Off-target site prediction for CRISPR/Cas is claimed as a principal contribution.
 3. The paper or its supplementary material gives a source-code location.
-4. Published 2020 or later.
+4. Published 2018 or later.
 
 Tools failing (3) are out of scope. Not publishing code is a different problem and is not
 counted as an audit failure here.
+
+**On criterion 4.** The bound is 2018 because that is when the learned off-target predictor
+literature begins: Lin and Wong, *Bioinformatics* (2018), state in their own abstract that
+no deep-learning application to CRISPR-Cas9 off-target prediction existed at the time. The
+bound is therefore the field's own start and not a round number.
+
+An earlier draft set it at 2020, which excluded the three most cited papers the search
+returns — Listgarten et al., *Nature Biomedical Engineering* (2018), 463 citations; Lin and
+Wong (2018), 253; CROP-IT, *Nucleic Acids Research* (2015), 288. That cuts against the
+research question. A submission justifies its search by citing a peer-reviewed publication,
+and the publications actually cited are the heavily cited ones; an audit that excludes them
+is an audit of tools no submission leans on.
+
+A year bound still has one honest purpose: a 2015 tool that will not run in 2026 may be
+telling us about software rot rather than about publication practice. That is handled in
+analysis, not by the bound — `published_year` is recorded with every audit so the two can be
+separated, and `TIME` exists in the failure taxonomy for the same reason.
 
 Target sample: 10 to 15 tools. Fewer and the distribution says nothing; more and the per-tool
 procedure gets thin.
@@ -152,6 +180,7 @@ repository: https://github.com/duwa2/CCLMoff
 deposit_doi: 10.6084/m9.figshare.27080566.v2
 commit_audited: 77d7acd
 audited_on: 2026-12-22
+published_year: 2025
 level_reached: L2
 artifacts:
   - role: model_weights
@@ -201,10 +230,14 @@ A third-party report is never recorded as our own finding.
   record kept, dated, as an appendix.
 - Apply the same protocol to code this project publishes.
 
-## 11. Amendments
+## 11. Design history
+
+This becomes an amendments log at the freeze. Until then it records how the design moved,
+so that the freeze can be seen to follow the design rather than precede it.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
-| 1.0 | 2026-12-21 | Initial freeze | — |
+| 0.3 | 2026-12-23 | Freeze withdrawn; document returns to a design draft. Criterion 4 moves from 2020 to 2018. Section 9 gains `published_year`. | Three amendments in three days showed the freeze preceded the design. The 2020 bound excluded the three most cited papers in the field, which cuts against the research question; 2018 is where the learned-predictor literature begins. `published_year` lets software rot be separated from publication defect in analysis rather than by the bound. |
+| 1.0 | 2026-12-21 | Initial freeze (withdrawn 2026-12-23) | — |
 | 1.2 | 2026-12-23 | Section 9: add an `artifacts` list to the record format, holding the role, name, size, digest, the publisher's published digest, where that value was read, and whether they match. | The verification itself was already required by section 7 as of v1.1; only its recording place changes, from prose notes to fields. This is a change to the record format and not to any level definition, failure code, threshold or budget, so no earlier record needs re-examining and no conclusion moves. The reason is external: a provenance record for regulatory use must carry artifact identity in a machine-readable form, and a writer cannot lift a checksum out of a prose note. |
 | 1.1 | 2026-12-22 | Section 7: require checksum verification against the deposit's published value before inspecting a downloaded artifact. Section 9: `deposit_doi` becomes a required field where weights or data are distributed separately. | Both arose in the CCLMoff pilot. The checksum is what lets the audit state it examined the distributed artifact itself; the repository commit does not identify a separately deposited checkpoint. Neither changes any level definition, threshold or budget, so no earlier record needs re-examining. |

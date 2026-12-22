@@ -5,6 +5,7 @@ repository:
 deposit_doi:           # required where weights or data are distributed separately
 commit_audited:
 audited_on:            # YYYY-MM-DD
+published_year:        # year of the peer-reviewed publication
 
 level_reached:         # L0 | L1 | L2 | L3 | L4 | L5
 

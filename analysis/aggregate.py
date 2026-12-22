@@ -56,6 +56,10 @@ def validate(record: dict) -> list[str]:
     if reached not in LEVELS:
         problems.append(f"level_reached {reached!r} is not one of {LEVELS}")
 
+    year = record.get("published_year")
+    if not isinstance(year, int) or not 1990 < year < 2100:
+        problems.append(f"published_year {year!r} is not a four-digit year (§9)")
+
     artifacts = record.get("artifacts")
     if artifacts is None:
         if record.get("deposit_doi"):

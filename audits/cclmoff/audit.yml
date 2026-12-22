@@ -1,9 +1,11 @@
+# Pilot, run during the protocol design period. Not part of any sample.
 tool: CCLMoff
 paper_doi: 10.1038/s42003-025-08275-6
 repository: https://github.com/duwa2/CCLMoff
 commit_audited: 77d7acd
 deposit_doi: 10.6084/m9.figshare.27080566.v2
 audited_on: 2026-12-22
+published_year: 2025
 
 level_reached: L2
 

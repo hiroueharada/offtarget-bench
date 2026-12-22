@@ -6,6 +6,14 @@ tool found later is recorded below as a known omission.
 
 ## Status: NOT FROZEN
 
+The protocol is a design draft as of 2026-12-23 and the tool list is still moving. Both are
+frozen together, once, when the list is complete, and registered then — the freeze is a
+single dated event with a third-party record, not a claim made in this repository about
+itself.
+
+Criterion 4 moved from 2020 to 2018 on 2026-12-23 (criteria §11), so candidates published in
+2018 and 2019 that earlier screens discarded on year alone are to be re-screened.
+
 Criteria §3 requires structured queries on PubMed and Google Scholar **and** the tool tables
 of existing review articles. Review tables: done. PubMed: run, 72 records, **all 72 screened
 on title**. Google Scholar: run 2026-12-23, three queries, 107 records returned in all.
