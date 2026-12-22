@@ -50,6 +50,15 @@ arXiv:2603.22018) compare paper text against code semantically, without installi
 anything. Neither checks whether the distributed weights load into the published architecture,
 or whether reported metrics reproduce. That is what L3 and L4 are for.
 
+Kaufmann et al. (*Hum Gene Ther*, 2026, doi:10.1177/10430342261466407) benchmark 14 in silico
+off-target tools on 3,827 deep-sequenced sites from the CRISPRoffT database, and report weak
+to moderate correlation between prediction scores and indel frequencies, moderate
+precision-recall across all tools, and about 77% recall among the top 500 candidate sites.
+That is the predictive-performance axis, measured on tools they could run. This project asks
+the prior question — whether the published artifacts permit the evaluation at all — and the
+two are complementary: where a benchmark reports results for a tool whose artifacts do not
+reproduce, the gap belongs in the record.
+
 Cao et al. (*Deep Learning Based Models for CRISPR/Cas Off-Target Prediction*) evaluate six of
 these models — CRISPR-Net, CRISPR-IP, R-CRISPR, CRISPR-M, CrisprDNT and Crispr-SGRU — on six
 public datasets. That is a performance comparison: it reports how well the models predict,

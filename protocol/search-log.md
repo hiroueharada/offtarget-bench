@@ -6,12 +6,12 @@ tool found later is recorded below as a known omission.
 
 ## Status: NOT FROZEN
 
-Criteria §3 requires two things: structured queries on PubMed and Google Scholar, **and** the
-tool tables of existing review articles. The second is done. The first is not.
+Criteria §3 requires structured queries on PubMed and Google Scholar **and** the tool tables
+of existing review articles. Review tables: done. PubMed: run, 72 records returned, of which
+the first 39 by publication date have been screened on title. Google Scholar: not run.
 
-The candidate list below is therefore complete enough to audit against but is not yet the
-fixed sample. It is recorded now so that what was done, and what was not, is on the record
-before any further work.
+Screening of the remaining 33 records, and confirmation of criterion 1 for every candidate
+against its own paper, must finish before the list is frozen.
 
 ## Sources used
 
@@ -21,8 +21,43 @@ before any further work.
 | 2026-12-22 | *CRISPR-Cas9 off-target prediction using deep learning and its bioinformatics tools: a systematic review* (2026) | Distribution form per tool | Cross-check |
 | 2026-12-22 | Web search: `CRISPR Cas9 off-target prediction deep learning tool 2024 2025 GitHub` | — | Coverage check |
 | 2026-12-22 | Web search: `CRISPR off-target prediction models review CRISPR-Net CRISPR-IP CrisprDNT comparison` | — | Coverage check |
-| | PubMed, structured query | *(not yet run — required by criteria §3)* | |
+| 2026-12-22 | PubMed, structured query (below) | 72 records; 39 screened on title | Primary search |
 | | Google Scholar, structured query | *(not yet run — required by criteria §3)* | |
+
+### PubMed query as run, 2026-12-22
+
+```
+(CRISPR[Title/Abstract]) AND (off-target[Title/Abstract])
+AND (prediction[Title/Abstract] OR predictor[Title/Abstract])
+AND ("deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract]
+     OR "neural network"[Title/Abstract])
+AND 2020:2026[dp]
+```
+
+72 records. Sorted by publication date; the 39 most recent screened on title so far.
+
+## Candidates added by the PubMed search
+
+Tools post-dating Cao et al.'s table (2025), found in the screened records. Repositories not
+yet located; criterion 3 unconfirmed for all of them.
+
+| Tool | Paper | PMID |
+|---|---|---|
+| CRISCross | Jobson Pargeter W, et al. *Brief Bioinform* 2026 | 43171170 |
+| CRISPR-MBTF | Jahangiri-Sisakht A, et al. *Brief Bioinform* 2026 | 42261185 |
+| CrisprPr | Wu Y, et al. *Brief Bioinform* 2026 | 41911152 |
+| CRISPR-MFH | Zheng Y, et al. *Genes (Basel)* 2025 | 40282347 |
+| (DNABERT + epigenetic features) | Kimata K, et al. *PLoS One* 2025 | 41223195 |
+| (similarity-based transfer learning) | Charlier J, et al. *PLoS Comput Biol* 2025 | 41134871 |
+| CrisprBERT | Sari O, et al. *Bioinform Adv* 2024 | 39758829 |
+| CRISPR-MCA | Yang Y, et al. *PLoS Comput Biol* 2024 | 39226304 |
+
+The sample will therefore exceed the 10–15 target of criteria §2. Narrowing it is a decision
+to be recorded here before freezing, not made silently during auditing.
+
+One screened record is marked **Retracted** (Basarali MK, et al. *Funct Integr Genomics*
+2025, PMID 41136797). Not a tool paper, so not a candidate; recorded as an observation about
+the literature.
 
 ## Candidates meeting criteria 2–4
 
