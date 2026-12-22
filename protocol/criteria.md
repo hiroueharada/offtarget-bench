@@ -1,7 +1,7 @@
 # Audit protocol — criteria
 
 **Status:** frozen
-**Version:** 1.1
+**Version:** 1.2
 **Frozen on:** 2026-12-21 (amended 2026-12-22, section 11)
 **Applies to:** all tools audited in `audits/`
 
@@ -153,6 +153,14 @@ deposit_doi: 10.6084/m9.figshare.27080566.v2
 commit_audited: 77d7acd
 audited_on: 2026-12-22
 level_reached: L2
+artifacts:
+  - role: model_weights
+    name: CCLMoff_V1.ckpt
+    bytes: 568774755
+    digest: {md5: 80b311715969524a3972ab75928f3969}
+    publisher_digest: {md5: 80b311715969524a3972ab75928f3969}
+    publisher_digest_source: figshare article 27080566 file metadata, retrieved 2026-12-22
+    match: true
 levels:
   L0: {status: pass}
   L1: {status: fail, codes: [D1, D2]}
@@ -166,6 +174,15 @@ upstream_report: https://github.com/duwa2/CCLMoff/issues/4
 
 `deposit_doi` is required whenever weights or data are distributed separately from the
 repository, because the repository commit does not identify them.
+
+`artifacts` records every separately distributed file the audit examined: weights,
+evaluation data, and anything else the tool cannot be run or checked without. Section 7
+already requires the checksum to be verified against the deposit's published value before
+the file is inspected; this records the result of that verification in fields rather than in
+prose, so it can be read mechanically. `publisher_digest_source` names where the published
+value was read and when, because a deposit can be revised. `match: false` is a finding in
+its own right and is noted alongside. Where no artifact is distributed separately, the list
+is empty.
 
 `status` is one of `pass`, `fail`, `undetermined`. `undetermined` is used for a level neither
 confirmed nor refuted by this audit, including anything known only from third-party reports.
@@ -189,4 +206,5 @@ A third-party report is never recorded as our own finding.
 | Version | Date | Change | Reason |
 |---|---|---|---|
 | 1.0 | 2026-12-21 | Initial freeze | — |
+| 1.2 | 2026-12-23 | Section 9: add an `artifacts` list to the record format, holding the role, name, size, digest, the publisher's published digest, where that value was read, and whether they match. | The verification itself was already required by section 7 as of v1.1; only its recording place changes, from prose notes to fields. This is a change to the record format and not to any level definition, failure code, threshold or budget, so no earlier record needs re-examining and no conclusion moves. The reason is external: a provenance record for regulatory use must carry artifact identity in a machine-readable form, and a writer cannot lift a checksum out of a prose note. |
 | 1.1 | 2026-12-22 | Section 7: require checksum verification against the deposit's published value before inspecting a downloaded artifact. Section 9: `deposit_doi` becomes a required field where weights or data are distributed separately. | Both arose in the CCLMoff pilot. The checksum is what lets the audit state it examined the distributed artifact itself; the repository commit does not identify a separately deposited checkpoint. Neither changes any level definition, threshold or budget, so no earlier record needs re-examining. |

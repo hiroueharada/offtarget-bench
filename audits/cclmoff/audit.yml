@@ -7,6 +7,22 @@ audited_on: 2026-12-22
 
 level_reached: L2
 
+artifacts:
+  - role: model_weights
+    name: CCLMoff_V1.ckpt
+    bytes: 568774755
+    digest: {md5: 80b311715969524a3972ab75928f3969}
+    publisher_digest: {md5: 80b311715969524a3972ab75928f3969}
+    publisher_digest_source: figshare article 27080566 file metadata, retrieved 2026-12-22
+    match: true
+  - role: evaluation_data
+    name: CCLMoff_dataset.csv
+    bytes: 714692329
+    digest: {md5: 2a9be5c69a89c8eee3fdef0c03efae3a}
+    publisher_digest: {md5: 2a9be5c69a89c8eee3fdef0c03efae3a}
+    publisher_digest_source: figshare article 27080566 file metadata, retrieved 2026-12-22
+    match: true
+
 levels:
   L0: {status: pass}
   L1:

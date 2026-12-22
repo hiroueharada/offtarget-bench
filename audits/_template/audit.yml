@@ -8,6 +8,17 @@ audited_on:            # YYYY-MM-DD
 
 level_reached:         # L0 | L1 | L2 | L3 | L4 | L5
 
+# Every separately distributed file this audit examined. Empty list where none.
+# The checksum comparison is required by §7; this records its result in fields.
+artifacts:
+  - role:              # model_weights | evaluation_data | training_data | other
+    name:              # file name as distributed
+    bytes:
+    digest: {}         # {md5: ...} or {sha256: ...} as computed here
+    publisher_digest: {}   # the value the publisher states
+    publisher_digest_source:   # where it was read, and when
+    match:             # true | false; false needs a note and is a finding
+
 levels:
   L0: {status: }       # pass | fail | undetermined
   L1: {status: }

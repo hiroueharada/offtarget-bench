@@ -55,6 +55,44 @@ def validate(record: dict) -> list[str]:
     reached = record.get("level_reached")
     if reached not in LEVELS:
         problems.append(f"level_reached {reached!r} is not one of {LEVELS}")
+
+    artifacts = record.get("artifacts")
+    if artifacts is None:
+        if record.get("deposit_doi"):
+            problems.append(
+                "deposit_doi is set but no artifacts are listed; §9 requires the "
+                "separately distributed files the audit examined"
+            )
+    elif not isinstance(artifacts, list):
+        problems.append("artifacts must be a list")
+    else:
+        for i, art in enumerate(artifacts):
+            art = art or {}
+            where = art.get("name") or art.get("role") or f"artifacts[{i}]"
+            for field in ("role", "name", "digest", "publisher_digest",
+                          "publisher_digest_source"):
+                if not art.get(field):
+                    problems.append(f"{where}: {field} is absent (§9)")
+            if art.get("match") not in (True, False):
+                problems.append(f"{where}: match must be true or false (§9)")
+            elif art.get("match") is False and not art.get("note"):
+                problems.append(
+                    f"{where}: match is false, which is a finding, and needs a note (§9)"
+                )
+            digest, published = art.get("digest") or {}, art.get("publisher_digest") or {}
+            shared = set(digest) & set(published)
+            if digest and published and not shared:
+                problems.append(
+                    f"{where}: digest and publisher_digest share no algorithm, so "
+                    "they were never compared"
+                )
+            for algo in shared:
+                agree = str(digest[algo]).lower() == str(published[algo]).lower()
+                if agree is not (art.get("match") is True):
+                    problems.append(
+                        f"{where}: match is {art.get('match')!r} but the {algo} values "
+                        f"{'agree' if agree else 'differ'}"
+                    )
     return problems
 
 
