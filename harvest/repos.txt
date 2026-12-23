@@ -1,0 +1,15 @@
+# Candidate repositories, from protocol/search-log.md. One owner/name per line.
+duwa2/CCLMoff
+BrokenStringx/CRISPR-BERT
+lyotvincent/CRISPR-M
+BrokenStringx/Crispr-sgru
+tzpranto/CRISPR-DIPOFF
+gzrgzx/CRISPR_Data_Imbalance
+florianst/picrispr
+BioinfoVirgo/CRISPR-IP
+bakirillov/uace
+Peppags/CRISPRont-CRISPRofft
+dagrate/dl-offtarget
+LQYoLH/CnnCrispr
+JasonLinjc/CRISPR-Net
+yuuuuzhang/DL-CRISPR_offtarget_prediction

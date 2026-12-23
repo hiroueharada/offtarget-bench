@@ -1,0 +1,530 @@
+[
+ {
+  "repo": "duwa2/CCLMoff",
+  "reachable": true,
+  "weight_files": [],
+  "arch_specs": [],
+  "deposit_links": [
+   "figshare"
+  ],
+  "file_count": 11,
+  "note": null
+ },
+ {
+  "repo": "BrokenStringx/CRISPR-BERT",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "datasets/I1.pkl",
+    "format": "pickle"
+   },
+   {
+    "path": "weight/I1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weight/bert_weight/uncased_L-2_H-256_A-4/bert_model.ckpt.index",
+    "format": "tensorflow-ckpt-index"
+   }
+  ],
+  "arch_specs": [
+   "weight/bert_weight/uncased_L-2_H-256_A-4/bert_config.json"
+  ],
+  "deposit_links": [],
+  "file_count": 29,
+  "note": null
+ },
+ {
+  "repo": "lyotvincent/CRISPR-M",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "test/3mismatch/CFDScoring/mismatch_score.pkl",
+    "format": "pickle"
+   },
+   {
+    "path": "test/3mismatch/CFDScoring/pam_scores.pkl",
+    "format": "pickle"
+   },
+   {
+    "path": "test/7visualization/tcrispr_model.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "test/9random_seed_test/mismatch_score.pkl",
+    "format": "pickle"
+   },
+   {
+    "path": "test/9random_seed_test/pam_scores.pkl",
+    "format": "pickle"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 350,
+  "note": null
+ },
+ {
+  "repo": "BrokenStringx/Crispr-sgru",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "weights/BE3/BE3_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/BE3/BE3_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/BE3/BE3_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/BE3/BE3_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/BE3/BE3_4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/CHANGEseq/CHANGEseq_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/CHANGEseq/CHANGEseq_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/CHANGEseq/CHANGEseq_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/CHANGEseq/CHANGEseq_4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/CHANGEseq/CHANGEseq_5.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II5/II5_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II5/II5_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II5/II5_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II5/II5_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II5/II5_4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II6/II6_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II6/II6_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II6/II6_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II6/II6_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/II6/II6_4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/hek/hek_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/hek/hek_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/hek/hek_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/hek/hek_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/hek/hek_4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/k562/k562_0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/k562/k562_1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/k562/k562_2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/k562/k562_3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "weights/k562/k562_4.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 59,
+  "note": null
+ },
+ {
+  "repo": "tzpranto/CRISPR-DIPOFF",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "Trained Models/best_lstm_model.pth",
+    "format": "pytorch"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 16,
+  "note": null
+ },
+ {
+  "repo": "gzrgzx/CRISPR_Data_Imbalance",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 18,
+  "note": null
+ },
+ {
+  "repo": "florianst/picrispr",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "default_vals/defaultvals_tf_interface_type_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_interface_type_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_interface_type_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_interface_type_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_tf_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_interface_type_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_interface_type_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_interface_type_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_interface_type_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "default_vals/defaultvals_torch_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s2_class_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s2_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s4_class_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_interface_type_s4_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s2.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s2_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s2_class_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s2_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s4.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s4_class.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s4_class_weights.pickle",
+    "format": "pickle"
+   },
+   {
+    "path": "models/trainresult_tf_s4_weights.pickle",
+    "format": "pickle"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 42,
+  "note": null
+ },
+ {
+  "repo": "BioinfoVirgo/CRISPR-IP",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "example_saved/example+crispr_ip.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 20,
+  "note": null
+ },
+ {
+  "repo": "bakirillov/uace",
+  "reachable": true,
+  "weight_files": [],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 42,
+  "note": null
+ },
+ {
+  "repo": "Peppags/CRISPRont-CRISPRofft",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "crispr_offt.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "crispr_ont.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 20,
+  "note": null
+ },
+ {
+  "repo": "dagrate/dl-offtarget",
+  "reachable": true,
+  "weight_files": [],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 48,
+  "note": null
+ },
+ {
+  "repo": "LQYoLH/CnnCrispr",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 35,
+  "note": null
+ },
+ {
+  "repo": "JasonLinjc/CRISPR-Net",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "code/aggregate_models/CRISPR_Net_weights.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [
+   "code/aggregate_models/CRISPR_Net_model.json",
+   "code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_structure.json"
+  ],
+  "deposit_links": [],
+  "file_count": 42,
+  "note": null
+ },
+ {
+  "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+  "reachable": true,
+  "weight_files": [
+   {
+    "path": "model/m0.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m1.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m2.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m3.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m4.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m5.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m6.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m7.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m8.h5",
+    "format": "keras/hdf5"
+   },
+   {
+    "path": "model/m9.h5",
+    "format": "keras/hdf5"
+   }
+  ],
+  "arch_specs": [],
+  "deposit_links": [],
+  "file_count": 21,
+  "note": null
+ }
+]

@@ -12,7 +12,15 @@ single dated event with a third-party record, not a claim made in this repositor
 itself.
 
 Criterion 4 moved from 2020 to 2018 on 2026-12-23 (criteria §11), so candidates published in
-2018 and 2019 that earlier screens discarded on year alone are to be re-screened.
+2018 and 2019 that earlier screens discarded on year alone are to be re-screened. Three
+tools excluded on year alone now meet criterion 4 and re-enter as candidates: DeepCRISPR
+(2018), CNN_std (2018) and AttnToMismatch_CNN (2019). CRISOT (Chen et al., Nat Commun 2023)
+is added as a candidate from the Scholar search below.
+
+The primary analysis has moved from per-tool hand audits to a mechanical screen of published
+checkpoints for correspondence with published architectures; see `protocol/checkpoint-screen.md`
+when it is written. The tool list and these search records serve both. Hand audits continue
+on a small subset, to establish what the mechanical screen misses.
 
 Criteria §3 requires structured queries on PubMed and Google Scholar **and** the tool tables
 of existing review articles. Review tables: done. PubMed: run, 72 records, **all 72 screened
