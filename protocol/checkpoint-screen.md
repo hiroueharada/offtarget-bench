@@ -1,7 +1,7 @@
 # Checkpoint correspondence screen
 
 **Status:** design draft — NOT frozen
-**Version:** 0.1
+**Version:** 0.2
 **Applies to:** nothing yet. No artifact has been screened under a frozen protocol.
 
 This document is the protocol for the primary analysis. It will be frozen once, together
@@ -77,6 +77,14 @@ and they are not interchangeable.
 | **A. Specification shipped with the weights** — a Keras `model.json`, a config file in the same deposit, a `model_config` attribute inside the file | Self-contained: the artifact declares what it is, so no interpretation is involved | match or mismatch |
 | **B. Model definition code in the same repository**, at a pinned commit | Requires locating the class the checkpoint was saved from, which is usually unambiguous and occasionally not | match or mismatch |
 | **C. The architecture as described in the paper's prose** | Prose is not a specification; a faithful implementation may differ from a reader's reconstruction of it | **undetermined only** |
+
+**Source B is not automatically decisive.** A model class is often parameterised by a
+configuration, and the same class then expresses several architectures. CRISPR-DIPOFF
+illustrates both sides: its class creates an embedding layer only when `vocab_size > 0`, so
+the code alone cannot say whether a checkpoint lacking embedding weights is defective or
+correct — and the repository also publishes the loader with the configuration used, which
+settles it. Where a parameterised definition is published without the configuration the
+artifact was saved under, the verdict is `AMBIG`, not mismatch.
 
 **A mismatch is never declared against source C alone.** This rule is the main protection
 against the failure mode that would discredit the whole exercise: reporting a defect that
@@ -184,4 +192,5 @@ This becomes an amendments log at the freeze, as in `criteria.md` §11.
 
 | Version | Date | Change | Reason |
 |---|---|---|---|
+| 0.2 | 2026-12-23 | §5: a parameterised model definition published without its configuration supports `AMBIG`, not a verdict. §8: the decision rule is inverted to a list of classes known to be parametric. | Both came from the first screening pass. The inverted rule replaced a list of parameterless classes, which cannot terminate because a model may declare any custom class; under the old rule eight artifacts were reported as mismatches that were framework-generated operation wrappers, positional encodings and an attention layer without a scale. |
 | 0.1 | 2026-12-23 | Initial draft | Written before any artifact was screened, and after the harvest established that 11 of 14 candidate repositories distribute weights and that most are Keras HDF5. The harvest informs what the screen must read; it contains no comparison and no verdict. |

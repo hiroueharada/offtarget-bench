@@ -1,0 +1,42 @@
+schema: offtarget-bench/checkpoint-screen/0.2
+tool: CRISPR-DIPOFF
+paper_doi: 10.1093/bib/bbae184
+repository: https://github.com/tzpranto/CRISPR-DIPOFF
+artifact: Trained Models/best_lstm_model.pth
+format: pytorch
+screened_on: 2026-12-23
+
+reference:
+  source: B
+  where: >-
+    Predict with LSTM Model.ipynb — class RNN_Model_Generic, together with
+    load_best_rnn_model(), which publishes the configuration the checkpoint is
+    loaded under.
+  configuration_published: true
+  configuration:
+    vocab_size: 0
+    emb_size: 4
+    hidden_size: 512
+    lstm_layers: 1
+    bi_lstm: true
+    number_hidder_layers: 2
+
+observed_keys: 14
+expected_from_configuration:
+  - "no embedding (vocab_size is 0, and the class creates one only when it is positive)"
+  - "lstm.{weight_ih,weight_hh,bias_ih,bias_hh}_l0 and the _reverse pair (1 layer, bidirectional)"
+  - "hidden_layers.0.0 and hidden_layers.1.0, weight and bias (2 hidden layers)"
+  - "output.weight and output.bias"
+
+verdict: match
+scope: names only
+note: >-
+  Every key the configuration implies is present and no key is present that it
+  does not imply. Tensor shapes were not compared: the reader recovers key names
+  from the archive pickle without PyTorch, and shape metadata is not yet
+  extracted, so hidden_size = 512 is not confirmed from the artifact. The verdict
+  is therefore name-level and is recorded as such rather than as a full match.
+
+  Had the configuration not been published, the absent embedding weights could
+  not have been told apart from a defect, and the verdict would have been AMBIG.
+  That is the case the screen protocol §5 now names.
