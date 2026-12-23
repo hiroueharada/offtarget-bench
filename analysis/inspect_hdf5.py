@@ -168,6 +168,28 @@ def inspect(path):
         lib.H5Fclose(HID(fid))
         raise ValueError(f"{path}: HDF5 object traversal failed")
 
+    def layer_groups(names):
+        """The groups that correspond to layers, whatever the save format.
+
+        A file written by Keras save_model nests the layers under
+        `model_weights/`, with optimizer state beside it under
+        `optimizer_weights/`; one written by save_weights puts the layers at
+        the top level. Reading the top level in the first case yields
+        `model_weights` and nothing else, which makes every layer look absent.
+        Optimizer state is training bookkeeping, not architecture, and is
+        excluded here.
+        """
+        nested, flat = set(), set()
+        for n in names:
+            parts = n.split("/")
+            if parts[0] == "optimizer_weights":
+                continue
+            if parts[0] == "model_weights" and len(parts) > 1:
+                nested.add(parts[1])
+            elif len(parts) > 1:
+                flat.add(parts[0])
+        return sorted(nested) if nested else sorted(flat)
+
     out = {
         "file": os.path.basename(path),
         "bytes": os.path.getsize(path),
@@ -175,6 +197,8 @@ def inspect(path):
         "tensors": [],
         "parameters": 0,
         "top_level_groups": sorted({d.split("/")[0] for d in datasets if "/" in d}),
+        "layer_groups": layer_groups(datasets),
+        "has_optimizer_state": any(d.startswith("optimizer_weights/") for d in datasets),
     }
     for name in sorted(datasets):
         shape, dtype = _dataset_shape(lib, fid, name)
@@ -195,9 +219,29 @@ def inspect(path):
     return out
 
 
-# Keras layer classes that hold no trained parameters. A declared layer of one
-# of these classes is expected to have no weight group, so its absence is not a
-# discrepancy. Anything else is parametric unless it is listed here.
+# Whether a declared layer must carry weights is decided from a list of classes
+# KNOWN to be parametric, not from a list known to be parameterless. The
+# inverse rule is unbounded: a model may declare a custom layer, or a wrapper
+# the framework generated for a raw tensor operation, and treating every
+# unfamiliar class as parametric reports those as missing weights. A layer
+# whose class is not recognised therefore cannot produce a mismatch, which is
+# protocol/checkpoint-screen.md §8 applied where it bites.
+KNOWN_PARAMETRIC = {
+    "Dense", "Embedding", "Conv1D", "Conv2D", "Conv3D", "SeparableConv1D",
+    "SeparableConv2D", "DepthwiseConv1D", "DepthwiseConv2D",
+    "Conv1DTranspose", "Conv2DTranspose", "Conv3DTranspose",
+    "LocallyConnected1D", "LocallyConnected2D",
+    "LSTM", "GRU", "SimpleRNN", "ConvLSTM1D", "ConvLSTM2D", "ConvLSTM3D",
+    "LSTMCell", "GRUCell", "SimpleRNNCell",
+    "Bidirectional", "TimeDistributed", "RNN",
+    "BatchNormalization", "LayerNormalization", "GroupNormalization",
+    "UnitNormalization", "SpectralNormalization",
+    "MultiHeadAttention", "AdditiveAttention",
+    "PReLU", "EinsumDense", "Dot",
+}
+
+# Classes that hold no trained parameters. Kept for reporting; the decision
+# rule above does not depend on it.
 PARAMETERLESS = {
     "InputLayer", "Activation", "ReLU", "LeakyReLU", "PReLU", "ELU",
     "ThresholdedReLU", "Softmax", "Dropout", "SpatialDropout1D",
@@ -243,8 +287,11 @@ def main(argv=None):
 
     print(f"{rec['file']}  {rec['bytes']:,} bytes  "
           f"{rec['dataset_count']} datasets  {rec['parameters']:,} parameters")
-    if rec["top_level_groups"]:
-        print(f"  top-level groups: {', '.join(rec['top_level_groups'][:12])}")
+    if rec["layer_groups"]:
+        print(f"  layer groups ({len(rec['layer_groups'])}): "
+              f"{', '.join(rec['layer_groups'][:12])}")
+    if rec["has_optimizer_state"]:
+        print("  optimizer state present (not architecture; excluded)")
     for t in rec["tensors"][:40]:
         print(f"    {t['name']:<60} {tuple(t['shape'])}")
     if len(rec["tensors"]) > 40:
@@ -262,13 +309,19 @@ def main(argv=None):
               f"({len(declared) if declared else 0} layers declared)")
 
     if declared:
-        groups = set(rec["top_level_groups"])
-        parametric = [(n, c) for n, c in declared if n and c not in PARAMETERLESS]
+        groups = set(rec["layer_groups"])
+        parametric = [(n, c) for n, c in declared if n and c in KNOWN_PARAMETRIC]
+        unknown = [(n, c) for n, c in declared
+                   if n and c not in KNOWN_PARAMETRIC and c not in PARAMETERLESS]
         missing = [n for n, _ in parametric if n not in groups]
         extra = sorted(groups - {n for n, _ in declared if n})
         print(f"  layers declared: {len(declared)} "
-              f"({len(parametric)} of them parametric)")
-        print(f"  parametric layers with no weight group: {len(missing)}"
+              f"({len(parametric)} known parametric, {len(unknown)} unrecognised)")
+        if unknown:
+            print(f"    unrecognised classes: "
+                  f"{', '.join(sorted({c for _, c in unknown})[:6])}"
+                  " — cannot produce a mismatch")
+        print(f"  known-parametric layers with no weight group: {len(missing)}"
               + (f" — {', '.join(missing[:8])}" if missing else ""))
         print(f"  weight groups absent from the architecture: {len(extra)}"
               + (f" — {', '.join(extra[:8])}" if extra else ""))

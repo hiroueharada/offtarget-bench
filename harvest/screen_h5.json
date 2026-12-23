@@ -1,0 +1,1540 @@
+[
+ {
+  "artifact": "/home/claude/untrusted_weights/BioinfoVirgo_CRISPR-IP/example_saved/example+crispr_ip.h5",
+  "bytes": 895768,
+  "datasets": 51,
+  "parameters": 202066,
+  "groups": [
+   "batch_normalization",
+   "bidirectional",
+   "conv2d",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 18,
+  "parametric": 6,
+  "unrecognised_classes": [
+   "Attention",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_CRISPR-BERT/weight/I1.h5",
+  "bytes": 40786808,
+  "datasets": 63,
+  "parameters": 10175277,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2",
+   "model_3"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_5.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_0.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_1.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_2.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_3.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_4.h5",
+  "bytes": 1691920,
+  "datasets": 32,
+  "parameters": 408324,
+  "groups": [
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "dense",
+   "dense_1",
+   "dense_2"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.5.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+  "bytes": 1541592,
+  "datasets": 135,
+  "parameters": 356127,
+  "groups": [
+   "batch_normalization_1",
+   "batch_normalization_2",
+   "batch_normalization_3",
+   "batch_normalization_4",
+   "batch_normalization_5",
+   "bidirectional_1",
+   "conv1d_1",
+   "conv1d_2",
+   "conv1d_3",
+   "conv1d_4",
+   "conv1d_5",
+   "dense_1",
+   "dense_2",
+   "embedding_1"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.4",
+  "reference": "A",
+  "declared": 24,
+  "parametric": 14,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+  "bytes": 537808,
+  "datasets": 41,
+  "parameters": 119032,
+  "groups": [
+   "batch_normalization_1",
+   "batch_normalization_2",
+   "batch_normalization_3",
+   "batch_normalization_4",
+   "batch_normalization_5",
+   "bidirectional_1",
+   "conv1d_1",
+   "conv1d_2",
+   "conv1d_3",
+   "conv1d_4",
+   "conv1d_5",
+   "dense_1",
+   "dense_2",
+   "embedding_1"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.2.4",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_offt.h5",
+  "bytes": 375880,
+  "datasets": 27,
+  "parameters": 81722,
+  "groups": [
+   "batch_normalization_1",
+   "batch_normalization_2",
+   "batch_normalization_3",
+   "conv1",
+   "conv11",
+   "conv2",
+   "conv3",
+   "dense1",
+   "dense2",
+   "dense3",
+   "embedding_1"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.2.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_ont.h5",
+  "bytes": 5029928,
+  "datasets": 15,
+  "parameters": 1247541,
+  "groups": [
+   "conv1",
+   "conv2",
+   "conv3",
+   "dense1",
+   "dense2",
+   "dense3",
+   "embedding_3",
+   "output"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.1.0",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/crispr_net/code/aggregate_models/CRISPR_Net_weights.h5",
+  "bytes": 312432,
+  "datasets": 20,
+  "parameters": 67691,
+  "groups": [
+   "bidirectional_1",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "conv2d_4",
+   "dense_1",
+   "dense_2",
+   "main_output"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.2.4",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/crispr_net/code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+  "bytes": 312432,
+  "datasets": 20,
+  "parameters": 67691,
+  "groups": [
+   "bidirectional_1",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "conv2d_4",
+   "dense_1",
+   "dense_2",
+   "main_output"
+  ],
+  "optimizer_state": false,
+  "keras_version": "2.2.4",
+  "verdict": "undetermined",
+  "reasons": [
+   "REF-NONE"
+  ],
+  "reference": null,
+  "note": "weights only; no architecture carried in the file"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+  "bytes": 7288376,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization_1",
+   "bidirectional_1",
+   "conv2d_1",
+   "dense_10",
+   "dense_11",
+   "dense_12",
+   "dense_13",
+   "dense_7",
+   "dense_8",
+   "dense_9",
+   "layer_normalization_5",
+   "layer_normalization_6",
+   "layer_normalization_7",
+   "layer_normalization_8",
+   "layer_normalization_9",
+   "multi_head_attention_2",
+   "multi_head_attention_3"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+  "bytes": 7289680,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization_194",
+   "bidirectional_194",
+   "conv2d_194",
+   "dense_1358",
+   "dense_1359",
+   "dense_1360",
+   "dense_1361",
+   "dense_1362",
+   "dense_1363",
+   "dense_1364",
+   "layer_normalization_970",
+   "layer_normalization_971",
+   "layer_normalization_972",
+   "layer_normalization_973",
+   "layer_normalization_974",
+   "multi_head_attention_388",
+   "multi_head_attention_389"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+  "bytes": 7287216,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization",
+   "bidirectional",
+   "conv2d",
+   "dense",
+   "dense_1",
+   "dense_2",
+   "dense_3",
+   "dense_4",
+   "dense_5",
+   "dense_6",
+   "layer_normalization",
+   "layer_normalization_1",
+   "layer_normalization_2",
+   "layer_normalization_3",
+   "layer_normalization_4",
+   "multi_head_attention",
+   "multi_head_attention_1"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+  "bytes": 7289304,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization_67",
+   "bidirectional_67",
+   "conv2d_67",
+   "dense_469",
+   "dense_470",
+   "dense_471",
+   "dense_472",
+   "dense_473",
+   "dense_474",
+   "dense_475",
+   "layer_normalization_335",
+   "layer_normalization_336",
+   "layer_normalization_337",
+   "layer_normalization_338",
+   "layer_normalization_339",
+   "multi_head_attention_134",
+   "multi_head_attention_135"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+  "bytes": 7288240,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization_4",
+   "bidirectional_4",
+   "conv2d_4",
+   "dense_28",
+   "dense_29",
+   "dense_30",
+   "dense_31",
+   "dense_32",
+   "dense_33",
+   "dense_34",
+   "layer_normalization_20",
+   "layer_normalization_21",
+   "layer_normalization_22",
+   "layer_normalization_23",
+   "layer_normalization_24",
+   "multi_head_attention_8",
+   "multi_head_attention_9"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+  "bytes": 7288288,
+  "datasets": 153,
+  "parameters": 1767566,
+  "groups": [
+   "batch_normalization_5",
+   "bidirectional_5",
+   "conv2d_5",
+   "dense_35",
+   "dense_36",
+   "dense_37",
+   "dense_38",
+   "dense_39",
+   "dense_40",
+   "dense_41",
+   "layer_normalization_25",
+   "layer_normalization_26",
+   "layer_normalization_27",
+   "layer_normalization_28",
+   "layer_normalization_29",
+   "multi_head_attention_10",
+   "multi_head_attention_11"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.4.0",
+  "reference": "A",
+  "declared": 31,
+  "parametric": 17,
+  "unrecognised_classes": [
+   "PositionalEncoding",
+   "TensorFlowOpLayer"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/lyotvincent_CRISPR-M/test/7visualization/tcrispr_model.h5",
+  "bytes": 20828208,
+  "datasets": 252,
+  "parameters": 5116213,
+  "groups": [
+   "batch_normalization",
+   "batch_normalization_1",
+   "batch_normalization_2",
+   "batch_normalization_3",
+   "batch_normalization_4",
+   "batch_normalization_5",
+   "batch_normalization_6",
+   "bidirectional",
+   "bidirectional_1",
+   "bidirectional_2",
+   "bidirectional_3",
+   "conv2d",
+   "conv2d_1",
+   "conv2d_2",
+   "conv2d_3",
+   "conv2d_4",
+   "dense",
+   "dense_1",
+   "embedding",
+   "multi_head_attention",
+   "multi_head_attention_1",
+   "multi_head_attention_2",
+   "output"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.6.0",
+  "reference": "A",
+  "declared": 45,
+  "parametric": 23,
+  "unrecognised_classes": [
+   "PositionalEncoding"
+  ],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m0.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_161",
+   "conv2d_162",
+   "conv2d_163",
+   "conv2d_164",
+   "dense_81",
+   "dense_82"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m1.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_185",
+   "conv2d_186",
+   "conv2d_187",
+   "conv2d_188",
+   "dense_93",
+   "dense_94"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m2.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_325",
+   "conv2d_326",
+   "conv2d_327",
+   "conv2d_328",
+   "dense_163",
+   "dense_164"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m3.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_245",
+   "conv2d_246",
+   "conv2d_247",
+   "conv2d_248",
+   "dense_123",
+   "dense_124"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m4.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_309",
+   "conv2d_310",
+   "conv2d_311",
+   "conv2d_312",
+   "dense_155",
+   "dense_156"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m5.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_101",
+   "conv2d_102",
+   "conv2d_103",
+   "conv2d_104",
+   "dense_51",
+   "dense_52"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m6.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_61",
+   "conv2d_62",
+   "conv2d_63",
+   "conv2d_64",
+   "dense_31",
+   "dense_32"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m7.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_129",
+   "conv2d_130",
+   "conv2d_131",
+   "conv2d_132",
+   "dense_65",
+   "dense_66"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m8.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_137",
+   "conv2d_138",
+   "conv2d_139",
+   "conv2d_140",
+   "dense_69",
+   "dense_70"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m9.h5",
+  "bytes": 1029840,
+  "datasets": 49,
+  "parameters": 245178,
+  "groups": [
+   "conv2d_301",
+   "conv2d_302",
+   "conv2d_303",
+   "conv2d_304",
+   "dense_151",
+   "dense_152"
+  ],
+  "optimizer_state": true,
+  "keras_version": "2.2.5",
+  "reference": "A",
+  "declared": 7,
+  "parametric": 6,
+  "unrecognised_classes": [],
+  "missing": [],
+  "extra": [],
+  "verdict": "match"
+ }
+]
