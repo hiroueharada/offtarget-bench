@@ -36,3 +36,30 @@ environment where the framework cannot be installed.
 One architecture, one artifact, six inputs. Agreement here says nothing about the other
 layer types in the corpus, and the interpreter refuses rather than approximates anything
 it does not implement, so a second model may simply not run.
+
+## Corpus coverage: what can be re-executed from the deposit alone
+
+`validation/run_corpus.py` attempts every artifact that carries an architecture. The
+interpreter refuses a layer type rather than approximating it, so a refusal is a recorded
+outcome about the artifact's self-sufficiency, not a judgement of the work.
+
+Of the 19 self-describing artifacts, **11 re-execute from the deposit alone** and 8 do
+not. Every refusal has the same shape: the architecture references a layer whose
+behaviour is not in the deposit.
+
+| Cause | Artifacts | What it means |
+|---|---|---|
+| `TensorFlowOpLayer` | 7 | A wrapper the framework generated around a raw tensor operation. The specification records that an operation was applied, not what an independent implementation must compute. |
+| a custom layer class | 1 | The behaviour lives in the repository's Python, not in the artifact. |
+
+This is the result worth stating. A saved architecture is self-sufficient only while every
+layer is a standard framework class. As soon as a model uses a custom layer or a
+framework-generated operation wrapper, the deposit no longer determines the computation,
+and re-execution needs the authors' code as well as their artifact — which returns the
+problem to where it started.
+
+The interpreter's own narrowness is distinguished from this: the refusals it issued at
+earlier stages of development — a functional graph recorded under a later class name, a
+sequential chain, channels-first convolution, embeddings, one-dimensional convolution,
+batch normalisation with its axis stored as a list, multiple inputs — were limitations of
+this implementation and were removed. The two causes above are not.

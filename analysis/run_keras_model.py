@@ -86,8 +86,11 @@ def conv2d(x, w, cfg):
     kernel, bias = w["kernel"], w.get("bias")
     kh, kw = cfg["kernel_size"]
     sh, sw = cfg.get("strides", [1, 1])
-    if cfg.get("data_format", "channels_last") != "channels_last":
-        raise Unsupported("channels_first convolution")
+    # A kernel is stored the same way whatever the data format; only the
+    # activation map's axis order differs, so the map is moved and moved back.
+    first = cfg.get("data_format", "channels_last") == "channels_first"
+    if first:
+        x = np.transpose(x, (0, 2, 3, 1))
     if tuple(cfg.get("dilation_rate", [1, 1])) != (1, 1):
         raise Unsupported("dilated convolution")
     n, h, wd, c = x.shape
@@ -106,7 +109,35 @@ def conv2d(x, w, cfg):
     out = np.tensordot(cols, kernel, axes=([3, 4, 5], [0, 1, 2]))
     if bias is not None:
         out = out + bias
-    return activation(cfg.get("activation"))(out).reshape(n, oh, ow, -1)
+    out = activation(cfg.get("activation"))(out).reshape(n, oh, ow, -1)
+    return np.transpose(out, (0, 3, 1, 2)) if first else out
+
+
+def conv1d(x, w, cfg):
+    kernel, bias = w["kernel"], w.get("bias")
+    k = cfg["kernel_size"][0] if isinstance(cfg["kernel_size"], (list, tuple)) \
+        else cfg["kernel_size"]
+    stride = cfg.get("strides", [1])
+    stride = stride[0] if isinstance(stride, (list, tuple)) else stride
+    if cfg.get("data_format", "channels_last") != "channels_last":
+        raise Unsupported("channels_first 1-D convolution")
+    dil = cfg.get("dilation_rate", [1])
+    if (dil[0] if isinstance(dil, (list, tuple)) else dil) != 1:
+        raise Unsupported("dilated 1-D convolution")
+    n, length, _ = x.shape
+    if cfg.get("padding") == "same":
+        pl, pr = _same_pad(length, k, stride)
+        x = np.pad(x, ((0, 0), (pl, pr), (0, 0)))
+    elif cfg.get("padding") == "causal":
+        x = np.pad(x, ((0, 0), (k - 1, 0), (0, 0)))
+    elif cfg.get("padding") != "valid":
+        raise Unsupported(f"padding {cfg.get('padding')!r}")
+    windows = np.lib.stride_tricks.sliding_window_view(x, k, axis=1)[:, ::stride]
+    windows = np.transpose(windows, (0, 1, 3, 2))      # n, out, k, channels
+    out = np.tensordot(windows, kernel, axes=([2, 3], [0, 1]))
+    if bias is not None:
+        out = out + bias
+    return activation(cfg.get("activation"))(out)
 
 
 def dense(x, w, cfg):
@@ -117,10 +148,15 @@ def dense(x, w, cfg):
 
 
 def batchnorm(x, w, cfg):
+    # Keras stores the axis as a list in some versions and an integer in others.
     axis = cfg.get("axis", -1)
+    if isinstance(axis, (list, tuple)):
+        if len(axis) != 1:
+            raise Unsupported(f"batch normalisation over axes {axis}")
+        axis = axis[0]
     eps = cfg.get("epsilon", 1e-3)
-    if axis not in (-1, x.ndim - 1):
-        raise Unsupported(f"batch normalisation on axis {axis}")
+    if axis % x.ndim != x.ndim - 1:
+        raise Unsupported(f"batch normalisation on axis {axis} of {x.ndim}")
     mean, var = w["moving_mean"], w["moving_variance"]
     gamma = w.get("gamma", 1.0)
     beta = w.get("beta", 0.0)
@@ -192,8 +228,16 @@ def apply_layer(cls, cfg, w, inputs):
         return activation(cfg.get("activation"))(x)
     if cls == "Conv2D":
         return conv2d(x, w, cfg)
+    if cls == "Conv1D":
+        return conv1d(x, w, cfg)
     if cls == "Dense":
         return dense(x, w, cfg)
+    if cls == "Embedding":
+        idx = np.asarray(x).astype(np.int64)
+        table = w["embeddings"]
+        if idx.min() < 0 or idx.max() >= table.shape[0]:
+            raise ValueError("embedding index outside the published table")
+        return table[idx]
     if cls == "BatchNormalization":
         return batchnorm(x, w, cfg)
     if cls == "Bidirectional":
@@ -217,14 +261,38 @@ def apply_layer(cls, cfg, w, inputs):
 
 # --- the graph ----------------------------------------------------------------
 
+# "Model" is the Keras 2.2-era name for the functional graph; later versions
+# call the same thing "Functional". "Sequential" is a chain, with no recorded
+# edges because every layer consumes the one before it.
+FUNCTIONAL = {"Model", "Functional"}
+SEQUENTIAL = {"Sequential"}
+
+
 class Model:
     def __init__(self, config, weights):
         self.cfg = config
         self.weights = weights
-        self.layers = {l["config"]["name"]: l for l in config["config"]["layers"]}
-        self.order = [l["config"]["name"] for l in config["config"]["layers"]]
-        self.inputs = [e[0] for e in config["config"]["input_layers"]]
-        self.outputs = [e[0] for e in config["config"]["output_layers"]]
+        self.sequential = config.get("class_name") in SEQUENTIAL
+        layers = config["config"]["layers"]
+        self.layers, self.order = {}, []
+        for i, l in enumerate(layers):
+            name = (l.get("config") or {}).get("name") or l.get("name") or f"layer_{i}"
+            l.setdefault("config", {}).setdefault("name", name)
+            self.layers[name] = l
+            self.order.append(name)
+        if self.sequential:
+            first = layers[0]
+            shape = (first.get("config") or {}).get("batch_input_shape") \
+                or config["config"].get("build_input_shape")
+            if shape and first["class_name"] != "InputLayer":
+                # A chain saved without an explicit input layer still records
+                # the shape it was built for; keep it where the runner looks.
+                first["config"]["batch_input_shape"] = list(shape)
+            self.inputs = [self.order[0]]
+            self.outputs = [self.order[-1]]
+        else:
+            self.inputs = [e[0] for e in config["config"]["input_layers"]]
+            self.outputs = [e[0] for e in config["config"]["output_layers"]]
 
     @classmethod
     def from_artifact(cls, weights_path, config_path=None):
@@ -237,19 +305,38 @@ class Model:
                 raise ValueError(f"{weights_path} carries no architecture; "
                                  "supply one published beside it")
             config = json.loads(carried)
-        if config.get("class_name") != "Model":
-            raise Unsupported(f"top-level {config.get('class_name')!r}; "
-                              "only the functional graph is interpreted")
+        kind = config.get("class_name")
+        if kind not in FUNCTIONAL | SEQUENTIAL:
+            raise Unsupported(f"top-level {kind!r}; only a functional graph "
+                              "or a sequential chain is interpreted")
         return cls(config, layer_weights(weights_path))
 
     def _sources(self, name):
+        if self.sequential:
+            i = self.order.index(name)
+            return [] if i == 0 else [self.order[i - 1]]
         inb = self.layers[name].get("inbound_nodes") or []
         return [e[0] for node in inb for e in node if isinstance(e, list)]
 
     def predict(self, x, dtype=np.float64):
-        values = {self.inputs[0]: np.asarray(x, dtype=dtype)}
+        """x is one array, or one per declared input, in the declared order."""
+        xs = list(x) if isinstance(x, (list, tuple)) else [x]
+        if len(xs) != len(self.inputs):
+            raise ValueError(f"model declares {len(self.inputs)} inputs, "
+                             f"{len(xs)} given")
+        xs = [np.asarray(a, dtype=dtype) if a.dtype.kind == "f" else np.asarray(a)
+              for a in map(np.asarray, xs)]
+        first = self.order[0]
+        values = {}
+        if self.layers[first]["class_name"] == "InputLayer" or not self.sequential:
+            values = dict(zip(self.inputs, xs))
         for name in self.order:
             if name in values:
+                continue
+            if self.sequential and name == first:
+                values[name] = apply_layer(self.layers[name]["class_name"],
+                                           self.layers[name]["config"],
+                                           self.weights.get(name, {}), [xs[0]])
                 continue
             layer = self.layers[name]
             srcs = self._sources(name)
