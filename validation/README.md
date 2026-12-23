@@ -63,3 +63,38 @@ earlier stages of development — a functional graph recorded under a later clas
 sequential chain, channels-first convolution, embeddings, one-dimensional convolution,
 batch normalisation with its axis stored as a list, multiple inputs — were limitations of
 this implementation and were removed. The two causes above are not.
+
+## Three published predictors, re-derived outside their framework
+
+Each case takes the authors' own inputs and the authors' own published outputs, and
+substitutes only the implementation between them. Encoders are reimplemented from the
+published source rather than imported; nothing from any artifact is executed.
+
+| Tool | Architecture | Rows | Largest absolute difference |
+|---|---|---|---|
+| CRISPR-Net | Functional graph: four parallel convolutions, a bidirectional LSTM with Keras 2.x hard-sigmoid recurrent activation, three dense layers | 6 | 5.1e-08 |
+| DL-CRISPR | Sequential, ensembled over ten models | 225 | 2.4e-07 |
+| CnnCrispr | Sequential with an embedding table | 5 | 1.9e-07 |
+
+All three agree at float32 resolution, which is the precision the published numbers are
+stored at. Together they cover a functional graph and two sequential chains, a recurrent
+layer, an embedding, an ensemble, and two different encoders — one of which the authors
+publish already applied, so that case substitutes nothing but the forward pass itself.
+
+One reading error on the way is worth recording. DL-CRISPR's published values exceed 1,
+which was first taken as a sign that the published file could not be the mean its script
+computes. It is the mean; the models end in a linear unit rather than a normalised one,
+so an average of ten of them is not bounded by 1. The hypothesis was wrong and the
+agreement is exact to 2.4e-07 across all 225 rows.
+
+### What three cases establish
+
+The behaviour of these predictors is a property of their weights and declared
+architecture, not of the software stack they were built in. A user who cannot install
+Keras 2.2 can still obtain the published numbers.
+
+### What they do not
+
+Three of the eleven artifacts that re-execute have published outputs to check against.
+For the other eight, the interpreter runs but there is nothing to compare its answers
+with, and agreement cannot be assumed from these three.
