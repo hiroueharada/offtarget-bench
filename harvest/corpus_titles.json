@@ -1,0 +1,11 @@
+{
+  "CRISPR-Net": "Quantifies CRISPR Off-Target Activities",
+  "CnnCrispr": "Deep learning improves the ability of sgRNA off-target propensity prediction",
+  "CCLMoff": "off-target prediction tool using language model",
+  "CRISPR-IP": "deep learning framework for predicting CRISPR",
+  "CRISPR-M": "multi-view deep learning model",
+  "CRISPR-DIPOFF": "interpretable deep learning approach for CRISPR Cas9",
+  "piCRISPR": "Physically informed features improve deep learning",
+  "CrisprDNT": "noisy and imbalanced data",
+  "Crispr-SGRU": "SGRU"
+}
