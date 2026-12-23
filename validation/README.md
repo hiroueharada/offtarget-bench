@@ -81,11 +81,26 @@ stored at. Together they cover a functional graph and two sequential chains, a r
 layer, an embedding, an ensemble, and two different encoders — one of which the authors
 publish already applied, so that case substitutes nothing but the forward pass itself.
 
-One reading error on the way is worth recording. DL-CRISPR's published values exceed 1,
-which was first taken as a sign that the published file could not be the mean its script
-computes. It is the mean; the models end in a linear unit rather than a normalised one,
-so an average of ten of them is not bounded by 1. The hypothesis was wrong and the
-agreement is exact to 2.4e-07 across all 225 rows.
+One reading error on the way is worth recording. DL-CRISPR's published values exceed 1
+— 97 of the 225 do — which was first taken as a sign that the published file could not
+be the mean its script computes. It is the mean, and the reason is in the artifact.
+
+The deposit carries a `training_config` naming the loss as mean squared error, and the
+final layer is `Dense(2)` with a linear activation. The model is a regression onto
+one-hot targets, not a classifier trained with cross-entropy. Under that design the
+output approximates a conditional expectation and nothing constrains it to the unit
+interval, a rectified output would clip the negative side the loss depends on, and a
+normalised output would contradict the loss. Scores above 1 are the design working, not
+a defect, and the published script's threshold of 0.5 is the natural boundary for a
+regression onto zero and one.
+
+It is worth noting what it took to establish that. The score is not a probability, and
+nothing in the published results file says so: the numbers look like probabilities until
+one of them exceeds 1. The fact that settles it was in the artifact's training
+configuration, which is read here as data and is not otherwise part of anyone's record.
+A downstream user who ranks by this score is fine; one who reads it as a calibrated
+probability, or who moves the threshold, is not, and has no way to know from the outputs
+alone.
 
 ### What three cases establish
 
