@@ -1,0 +1,306 @@
+[
+ {
+  "artifact": "/home/claude/untrusted_weights/BioinfoVirgo_CRISPR-IP/example_saved/example+crispr_ip.h5",
+  "status": "checked",
+  "checks": 16,
+  "agree": 16,
+  "disagree": [],
+  "skipped": 4
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_CRISPR-BERT/weight/I1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_5.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_0.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_1.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_2.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_3.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_4.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 20
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_offt.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_ont.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/crispr_net/code/aggregate_models/CRISPR_Net_weights.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/crispr_net/code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+  "status": "no model_config"
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+  "status": "checked",
+  "checks": 24,
+  "agree": 24,
+  "disagree": [],
+  "skipped": 30
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/lyotvincent_CRISPR-M/test/7visualization/tcrispr_model.h5",
+  "status": "checked",
+  "checks": 50,
+  "agree": 50,
+  "disagree": [],
+  "skipped": 52
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m0.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m1.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m2.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m3.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m4.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m5.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m6.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m7.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m8.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ },
+ {
+  "artifact": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m9.h5",
+  "status": "checked",
+  "checks": 12,
+  "agree": 12,
+  "disagree": [],
+  "skipped": 0
+ }
+]
