@@ -8,11 +8,11 @@ on:
     - cron: '17 4 * * 1'
 
 jobs:
-  aggregate:
+  records:
+    name: Records and readers, no download
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -27,4 +27,62 @@ jobs:
         run: python -m pytest tests -v
 
       - name: Validate and aggregate audit records
-        run: python analysis/aggregate.py --format markdown | tee "$GITHUB_STEP_SUMMARY"
+        run: python analysis/aggregate.py --format markdown | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Manifest completeness
+        run: python3 -I harvest/build_manifest.py --check | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Records carry a checksum and a manifest key
+        run: |
+          python3 -I - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, sys
+          man = {e["key"] for e in json.load(open("harvest/artifacts.json"))["artifacts"]}
+          bad = []
+          for f in ["harvest/screen_h5.json", "harvest/verify_shapes.json",
+                    "validation/corpus_runs.json"]:
+              for r in json.load(open(f)):
+                  a = r.get("artifact", "")
+                  if a not in man:
+                      bad.append(f"{f}: {a} not in manifest")
+                  if not (r.get("sha256") or "") or len(r["sha256"]) != 64:
+                      bad.append(f"{f}: {a} has no SHA-256")
+                  if a.startswith("/") or "untrusted_weights" in a:
+                      bad.append(f"{f}: {a} is a local path")
+          print("## Record identity\n")
+          print(f"- records checked against the manifest: {'all pass' if not bad else len(bad)} ")
+          for b in bad[:20]:
+              print("  -", b)
+          sys.exit(1 if bad else 0)
+          PY
+
+  artifacts:
+    name: Negative controls and published-output validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y libhdf5-dev
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Retrieve artifacts, pinned and checksummed
+        run: python3 -I harvest/fetch_artifacts.py --artifacts ./artifacts
+
+      - name: Negative controls
+        env:
+          OFFTARGET_ARTIFACTS: ./artifacts
+        run: python -m pytest tests/test_negative_control.py -v
+
+      - name: Published inputs against published outputs
+        env:
+          OFFTARGET_ARTIFACTS: ./artifacts
+        run: |
+          python3 -I validation/crispr_net_published.py
+          python3 -I validation/dlcrispr_published.py
+          python3 -I validation/cnncrispr_published.py

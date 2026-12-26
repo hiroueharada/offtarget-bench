@@ -7,7 +7,13 @@ specification published beside them, and links to external deposits.
 
 ```
 python3 -I harvest/scan_repos.py harvest/repos.txt harvest/repos.json
+python3 -I harvest/fetch_artifacts.py --artifacts ./artifacts   # retrieve, pinned and checksummed
+python3 -I harvest/build_manifest.py --check                    # manifest completeness
 ```
+
+`artifacts.json` names every artifact by repository, commit, path and SHA-256.
+No weights are committed here; the manifest is what makes them retrievable and
+the per-artifact records checkable. See `../REPRODUCING.md`.
 
 The extension list is deliberately wide, so the scan over-collects: a CFD scoring table
 (`mismatch_score.pkl`) and a file of default values are picked up alongside genuine
@@ -21,7 +27,9 @@ and 2 publish an architecture specification beside the weights.
 
 ## First screening pass, 2026-12-23
 
-57 HDF5 artifacts across 11 repositories. 19 carry their own architecture (a Keras
+57 HDF5 artifacts across 9 repositories. Eleven repositories carry weight-shaped
+files; two of them contribute no HDF5 artifact — `tzpranto/CRISPR-DIPOFF` publishes a
+PyTorch `.pth` and `florianst/picrispr` publishes pickles — so the screen covers nine. 19 carry their own architecture (a Keras
 `model_config` attribute) and are checkable with nothing outside the file; all 19 report
 **match**. The remaining 38 were saved with `save_weights`, carry no architecture, and are
 recorded `REF-NONE`: a third party cannot check them without reconstructing the

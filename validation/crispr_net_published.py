@@ -21,6 +21,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "analysis"))
 from run_keras_model import Model  # noqa: E402
+from paths import artifact_root  # noqa: E402
 
 BASES = {"A": [1, 0, 0, 0, 0], "T": [0, 1, 0, 0, 0], "G": [0, 0, 1, 0, 0],
          "C": [0, 0, 0, 1, 0], "_": [0, 0, 0, 0, 1], "-": [0, 0, 0, 0, 0]}
@@ -46,7 +47,8 @@ def encode_pair(on_seq, off_seq):
 
 
 def main(argv):
-    repo = argv[1] if len(argv) > 1 else "/home/claude/untrusted_weights/crispr_net"
+    repo = argv[1] if len(argv) > 1 else os.path.join(
+        artifact_root(), "JasonLinjc", "CRISPR-Net")
     weights = os.path.join(repo, "code/scoring_models",
                            "CRISPR_Net_CIRCLE_elevation_SITE_weights.h5")
     config = os.path.join(repo, "code/scoring_models",

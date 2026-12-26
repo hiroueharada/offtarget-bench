@@ -16,6 +16,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "analysis"))
 from run_keras_model import Model  # noqa: E402
+from paths import artifact_root  # noqa: E402
 
 ALPHABET = "ACGT"
 PAIRS = ("AC", "AG", "AT", "CA", "CG", "CT", "GA", "GC", "GT", "TA", "TC", "TG")
@@ -41,8 +42,8 @@ def encode(on, off):
 
 
 def main(argv):
-    repo = argv[1] if len(argv) > 1 else \
-        "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction"
+    repo = argv[1] if len(argv) > 1 else os.path.join(
+        artifact_root(), "yuuuuzhang", "DL-CRISPR_offtarget_prediction")
     rows = list(csv.DictReader(open(os.path.join(repo, "input_example/test_pos.csv"),
                                     encoding="utf-8")))
     published = [float(r[0]) for r in

@@ -1,0 +1,5 @@
+# Only for reconstruction/, which trains a model rather than reading one.
+# Nothing in the screen, the validation or the tests needs these.
+-r requirements.txt
+pandas==2.2.3
+torch==2.5.1

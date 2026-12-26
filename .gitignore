@@ -1,0 +1,18 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Retrieved artifacts. Never committed: they are other people's published
+# weights, and their identity is recorded in harvest/artifacts.json instead.
+artifacts/
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+
+# Local environment
+.venv/
+venv/
+.DS_Store

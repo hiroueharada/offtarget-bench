@@ -26,12 +26,19 @@ checkout. The rules were fixed before any tool was audited.
 - `analysis/inspect_checkpoint.py` — reports a published checkpoint's `state_dict` keys, for
   L3. Works without PyTorch by disassembling the archive's pickle, so it reads a checkpoint
   without executing it.
+- `harvest/artifacts.json` — the artifact manifest: repository, commit, path and SHA-256 for
+  every artifact and companion file examined.
 
 ```bash
 pip install -r requirements.txt
 python analysis/aggregate.py
 python analysis/inspect_checkpoint.py path/to/model.ckpt --expect rna_model --expect dense1
 ```
+
+Artifacts are not committed. `harvest/artifacts.json` names each one by repository,
+commit, path and SHA-256; `harvest/fetch_artifacts.py` retrieves them pinned to those
+commits and verifies every digest. **`REPRODUCING.md` is the single path from a clean
+checkout to every quantity this project reports.**
 
 ## Status
 

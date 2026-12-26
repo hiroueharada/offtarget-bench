@@ -1,1 +1,7 @@
+# Reading artifacts, aggregating records, and the independent interpreter.
 PyYAML==6.0.3
+numpy==2.2.1
+
+# The HDF5 reader binds to the system HDF5 shared library through ctypes and
+# needs no Python binding. On Debian and Ubuntu that library is libhdf5-dev or
+# libhdf5-103; on macOS, `brew install hdf5`. See analysis/inspect_hdf5.py.

@@ -1,0 +1,653 @@
+{
+  "schema": "offtarget-bench/artifact-manifest/0.1",
+  "generated": "2026-12-27",
+  "artifact_count": 57,
+  "provenance_note": "Each path below was confirmed present in its repository tree at the commit recorded, and each SHA-256 was computed from the file retrieved at that commit, on 2026-12-27. The commit is the repository HEAD resolved on that date, NOT a commit recorded at screening time: the screening pass of 2026-12-23 did not record one, and did not record digests either. Where a repository has moved since 2026-12-23, the file checksummed here may differ from the file screened then; no claim is made that it does not. From this manifest forward, identity is pinned: fetch_artifacts.py retrieves these commits and refuses any file whose digest disagrees.",
+  "artifacts": [
+    {
+      "key": "BioinfoVirgo/CRISPR-IP:example_saved/example+crispr_ip.h5",
+      "repo": "BioinfoVirgo/CRISPR-IP",
+      "commit": "d2b91c8d3a757171311f5b2af4bb89b5f6c8e1df",
+      "path_in_repo": "example_saved/example+crispr_ip.h5",
+      "source_url": "https://github.com/BioinfoVirgo/CRISPR-IP/raw/d2b91c8d3a757171311f5b2af4bb89b5f6c8e1df/example_saved/example+crispr_ip.h5",
+      "bytes": 895768,
+      "sha256": "e8c62a5a62525c825e204d744208e1b9a31be6560c8d2c24f62962dc8cfaf31d",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BioinfoVirgo_CRISPR-IP/example_saved/example+crispr_ip.h5"
+    },
+    {
+      "key": "BrokenStringx/CRISPR-BERT:weight/I1.h5",
+      "repo": "BrokenStringx/CRISPR-BERT",
+      "commit": "5e1e2e21f52dff0fa97d83c4b536ba42eec0e576",
+      "path_in_repo": "weight/I1.h5",
+      "source_url": "https://github.com/BrokenStringx/CRISPR-BERT/raw/5e1e2e21f52dff0fa97d83c4b536ba42eec0e576/weight/I1.h5",
+      "bytes": 40786808,
+      "sha256": "8807331ddc00c996e40ffbc7fbce4ba0e99c9bb0e96671014b46db4fa489bdbc",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_CRISPR-BERT/weight/I1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/BE3/BE3_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/BE3/BE3_0.h5",
+      "bytes": 1691920,
+      "sha256": "dc87f069fabd01caa90c96dc3f41476d9be01c3474934fcacdd27e77e1c5c268",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/BE3/BE3_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/BE3/BE3_1.h5",
+      "bytes": 1691920,
+      "sha256": "ab1ec8d1ff6ee3c7790c11400b69823224a12765ed7173c08a9e89513fd5116b",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/BE3/BE3_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/BE3/BE3_2.h5",
+      "bytes": 1691920,
+      "sha256": "6bac66c18d23c0d84b8efa387c52ab5d0fdd4f91fd3e190c0f400c3a2ed924a7",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/BE3/BE3_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/BE3/BE3_3.h5",
+      "bytes": 1691920,
+      "sha256": "0d71863ed5fa62d1f7341b1b6855f7131bf1a1fbc99b4bd646becdf91d4e217a",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/BE3/BE3_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/BE3/BE3_4.h5",
+      "bytes": 1691920,
+      "sha256": "92780260382a2d211ce77514b70e8f5d34021aa167c2a9895947cea2711df11f",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/BE3/BE3_4.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/CHANGEseq/CHANGEseq_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/CHANGEseq/CHANGEseq_1.h5",
+      "bytes": 1691920,
+      "sha256": "4bd2bdf54f60c4211287b5f89d7d1a26fdf26a562df7b11afb584bf44e1dc38c",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/CHANGEseq/CHANGEseq_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/CHANGEseq/CHANGEseq_2.h5",
+      "bytes": 1691920,
+      "sha256": "fb787027efd3ecf0c00493f1eab7654872d1e20344dc4daa52a6add3add6d29b",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/CHANGEseq/CHANGEseq_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/CHANGEseq/CHANGEseq_3.h5",
+      "bytes": 1691920,
+      "sha256": "ffb510db65ae83398c576d4722ad077bccd356a4fe97f17d21b2b9d5e28222b6",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/CHANGEseq/CHANGEseq_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/CHANGEseq/CHANGEseq_4.h5",
+      "bytes": 1691920,
+      "sha256": "9a3880728bda0b5e040edb3a6072397b47cbd5c4138ebc5c53723ebf0d0cee8f",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_4.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_5.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/CHANGEseq/CHANGEseq_5.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/CHANGEseq/CHANGEseq_5.h5",
+      "bytes": 1691920,
+      "sha256": "815fedb05d2cf1778dc29d7260cd0519d354c0aaa82a97ca3d0100308c6abb5a",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/CHANGEseq/CHANGEseq_5.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II5/II5_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II5/II5_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II5/II5_0.h5",
+      "bytes": 1691920,
+      "sha256": "a85f164ba54700b26884f01e0188eba9bb40c2e09bc2c8531efb08fbe247e919",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II5/II5_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II5/II5_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II5/II5_1.h5",
+      "bytes": 1691920,
+      "sha256": "435668a5b83c9841babeb817c0ef3655956a5c7299156445f0749285d050565b",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II5/II5_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II5/II5_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II5/II5_2.h5",
+      "bytes": 1691920,
+      "sha256": "0ba82cf08b4cc0509059f221f65513fcc304b6b9d9ccac5ca5f84d236361f377",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II5/II5_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II5/II5_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II5/II5_3.h5",
+      "bytes": 1691920,
+      "sha256": "5fe80c079318a0528046f584092dee176ac833402c32bf2a42cd6ef01bbbdbf8",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II5/II5_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II5/II5_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II5/II5_4.h5",
+      "bytes": 1691920,
+      "sha256": "1e949c13be01acfa239dd9cf174c5df750a9147ad4f182e7529c551c05ada5d4",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II5/II5_4.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II6/II6_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II6/II6_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II6/II6_0.h5",
+      "bytes": 1691920,
+      "sha256": "4b09a4d041f5838bb39e2e3d92b165ad727df8442ce5c8fe9907ce95e2d4dd7f",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II6/II6_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II6/II6_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II6/II6_1.h5",
+      "bytes": 1691920,
+      "sha256": "a705a0778f6c358671178ae7e5cce9265fc83fa74a766a5f1cebe8eb0da98233",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II6/II6_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II6/II6_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II6/II6_2.h5",
+      "bytes": 1691920,
+      "sha256": "d010f30282a8e69a85e481b20f3aac2cd9f19b7bb0bff01cdd81f9dfda039bb1",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II6/II6_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II6/II6_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II6/II6_3.h5",
+      "bytes": 1691920,
+      "sha256": "18aa139c8d05d5557eb3f1c40e9b29a079ae23873f491f04a0780074c795d1b2",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/II6/II6_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/II6/II6_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/II6/II6_4.h5",
+      "bytes": 1691920,
+      "sha256": "c3a3ba4ee340fe1c7b22e496cfab1cd62b86cb74bbf9d8a5108679006f876be9",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/II6/II6_4.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
+      "bytes": 1691920,
+      "sha256": "f40340282be9021b2d04df78ad440903182d94e8759c754e9c7285576e811875",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
+      "bytes": 1691920,
+      "sha256": "853c5e5737d4a74db546cd70f8ecacbeac2e3801c55e6c119d7912c8f268cae4",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/hek/hek_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/hek/hek_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/hek/hek_0.h5",
+      "bytes": 1691920,
+      "sha256": "ac06aa98d0eb44957d9217e43a87f33a87609d043b01e131e37fbefe7334e71d",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/hek/hek_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/hek/hek_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/hek/hek_1.h5",
+      "bytes": 1691920,
+      "sha256": "0d43985b0567f69863696cac36032b325120a1754e15e9a1f8d3c1429a52f6d1",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/hek/hek_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/hek/hek_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/hek/hek_2.h5",
+      "bytes": 1691920,
+      "sha256": "ebc41a920daaff702dcc176b74c6598e5285b4de47fbe6d326e80b44ef4b33c1",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/hek/hek_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/hek/hek_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/hek/hek_3.h5",
+      "bytes": 1691920,
+      "sha256": "dbbe96c1cfe9b18667c287485316181b4d7c3d1007af877f117f9771424d3fcf",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/hek/hek_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/hek/hek_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/hek/hek_4.h5",
+      "bytes": 1691920,
+      "sha256": "8d342a93880eeb1bba4ec6448847690beb9b10a9e8d2ba60fcc9efc643d6bbda",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/hek/hek_4.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/k562/k562_0.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/k562/k562_0.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/k562/k562_0.h5",
+      "bytes": 1691920,
+      "sha256": "33dade7c0c3a4b93f486ac9a8b9a81070b43589b18f53782d51df44169efef07",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_0.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/k562/k562_1.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/k562/k562_1.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/k562/k562_1.h5",
+      "bytes": 1691920,
+      "sha256": "e1077a2ff96d807a234115764a9a842e9611c4afc8205d8b27c1343799b50272",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_1.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/k562/k562_2.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/k562/k562_2.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/k562/k562_2.h5",
+      "bytes": 1691920,
+      "sha256": "7e0e056a2550aa5f1ed17bb03100640849a7fc7fca7a7ac5f4d42edca76e904e",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_2.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/k562/k562_3.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/k562/k562_3.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/k562/k562_3.h5",
+      "bytes": 1691920,
+      "sha256": "42a9fd192532b64471c681171bce1bc274f61f0ab8fde7524440c3cfa909f3d6",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_3.h5"
+    },
+    {
+      "key": "BrokenStringx/Crispr-sgru:weights/k562/k562_4.h5",
+      "repo": "BrokenStringx/Crispr-sgru",
+      "commit": "89f4d76fb771cba8799fe7761f956d72c86fd579",
+      "path_in_repo": "weights/k562/k562_4.h5",
+      "source_url": "https://github.com/BrokenStringx/Crispr-sgru/raw/89f4d76fb771cba8799fe7761f956d72c86fd579/weights/k562/k562_4.h5",
+      "bytes": 1691920,
+      "sha256": "d3028b78252aa051ae1034807662c9d540f9280a238711d23ccafa7e5dd85ffd",
+      "local_path_at_screening": "/home/claude/untrusted_weights/BrokenStringx_Crispr-sgru/weights/k562/k562_4.h5"
+    },
+    {
+      "key": "LQYoLH/CnnCrispr:CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+      "repo": "LQYoLH/CnnCrispr",
+      "commit": "d11ee9a1cc075446ee1a1890fb5f88840167f200",
+      "path_in_repo": "CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+      "source_url": "https://github.com/LQYoLH/CnnCrispr/raw/d11ee9a1cc075446ee1a1890fb5f88840167f200/CnnCrispr_final/Model_save/CnnCrispr_model.h5",
+      "bytes": 1541592,
+      "sha256": "73f9957929a2a010d8117ab8767f379c56fbaf2fba83ecbf4f0b0ccf8e6ff0cc",
+      "local_path_at_screening": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_model.h5"
+    },
+    {
+      "key": "LQYoLH/CnnCrispr:CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+      "repo": "LQYoLH/CnnCrispr",
+      "commit": "d11ee9a1cc075446ee1a1890fb5f88840167f200",
+      "path_in_repo": "CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+      "source_url": "https://github.com/LQYoLH/CnnCrispr/raw/d11ee9a1cc075446ee1a1890fb5f88840167f200/CnnCrispr_final/Model_save/CnnCrispr_weights.h5",
+      "bytes": 537808,
+      "sha256": "db101df9451991d608208c0445b26f0bac9652558effb2cd5291e0ccafb81ccf",
+      "local_path_at_screening": "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_weights.h5"
+    },
+    {
+      "key": "Peppags/CRISPRont-CRISPRofft:crispr_offt.h5",
+      "repo": "Peppags/CRISPRont-CRISPRofft",
+      "commit": "6022dd34b54172d7e6c99435ac5f34314212e269",
+      "path_in_repo": "crispr_offt.h5",
+      "source_url": "https://github.com/Peppags/CRISPRont-CRISPRofft/raw/6022dd34b54172d7e6c99435ac5f34314212e269/crispr_offt.h5",
+      "bytes": 375880,
+      "sha256": "967a2d2179b6f7fa4a0936bb515545b9bd7de9ada01793824498c43253a51979",
+      "local_path_at_screening": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_offt.h5"
+    },
+    {
+      "key": "Peppags/CRISPRont-CRISPRofft:crispr_ont.h5",
+      "repo": "Peppags/CRISPRont-CRISPRofft",
+      "commit": "6022dd34b54172d7e6c99435ac5f34314212e269",
+      "path_in_repo": "crispr_ont.h5",
+      "source_url": "https://github.com/Peppags/CRISPRont-CRISPRofft/raw/6022dd34b54172d7e6c99435ac5f34314212e269/crispr_ont.h5",
+      "bytes": 5029928,
+      "sha256": "d5a075e7312845d4ae67f33efda6892a046d37339f81232705ac99385d075768",
+      "local_path_at_screening": "/home/claude/untrusted_weights/Peppags_CRISPRont-CRISPRofft/crispr_ont.h5"
+    },
+    {
+      "key": "JasonLinjc/CRISPR-Net:code/aggregate_models/CRISPR_Net_weights.h5",
+      "repo": "JasonLinjc/CRISPR-Net",
+      "commit": "0843c485b1d476f899bedb93a7dd2df42547c1e1",
+      "path_in_repo": "code/aggregate_models/CRISPR_Net_weights.h5",
+      "source_url": "https://github.com/JasonLinjc/CRISPR-Net/raw/0843c485b1d476f899bedb93a7dd2df42547c1e1/code/aggregate_models/CRISPR_Net_weights.h5",
+      "bytes": 312432,
+      "sha256": "0269ac574ee5d1ce8bf25117e5f8aa257dc25394bfdfaeed1f701abb3d1e6296",
+      "local_path_at_screening": "/home/claude/untrusted_weights/crispr_net/code/aggregate_models/CRISPR_Net_weights.h5"
+    },
+    {
+      "key": "JasonLinjc/CRISPR-Net:code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+      "repo": "JasonLinjc/CRISPR-Net",
+      "commit": "0843c485b1d476f899bedb93a7dd2df42547c1e1",
+      "path_in_repo": "code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+      "source_url": "https://github.com/JasonLinjc/CRISPR-Net/raw/0843c485b1d476f899bedb93a7dd2df42547c1e1/code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
+      "bytes": 312432,
+      "sha256": "a7f6aa381520f5c68fa1f099a6ef3ebc3b8ce846709b97dfde2053f26ca62f80",
+      "local_path_at_screening": "/home/claude/untrusted_weights/crispr_net/code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
+      "bytes": 7288376,
+      "sha256": "ef6f3f941cae8ad68890effcb508f08b178b696133a19f76ec79ef9c47bdc4f4",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5",
+      "bytes": 7289680,
+      "sha256": "a2dae614e7bf401c834be57867e69c2f52f2f5b6efdd0492911540b79b9f6a78",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_GHM.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5",
+      "bytes": 7287216,
+      "sha256": "90bf109cab40bc93007a0d46fa5c8e46d0c642101505a5224b106d1ba406280c",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_SMOTE.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5",
+      "bytes": 7289304,
+      "sha256": "cd94e722592d5f9d82c43f81db29c0a6b23b74ad09af05a0edfedbea6aa9535e",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_focal_loss.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5",
+      "bytes": 7288240,
+      "sha256": "3744cdce0344d3d0b332b97381eaa5737a77b682ecab2d9894b2223c8d12dc6e",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_oversampling.h5"
+    },
+    {
+      "key": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+      "repo": "gzrgzx/CRISPR_Data_Imbalance",
+      "commit": "c8dce53896a8077248d52d2f9e926601a27108aa",
+      "path_in_repo": "saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+      "source_url": "https://github.com/gzrgzx/CRISPR_Data_Imbalance/raw/c8dce53896a8077248d52d2f9e926601a27108aa/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5",
+      "bytes": 7288288,
+      "sha256": "7794526bc0363368bee843b65149a8d3cdccad391a54a199643872787470e8fe",
+      "local_path_at_screening": "/home/claude/untrusted_weights/gzrgzx_CRISPR_Data_Imbalance/saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_undersampling.h5"
+    },
+    {
+      "key": "lyotvincent/CRISPR-M:test/7visualization/tcrispr_model.h5",
+      "repo": "lyotvincent/CRISPR-M",
+      "commit": "6ade4696e287c155deaf549c1d3ad9f9476519e5",
+      "path_in_repo": "test/7visualization/tcrispr_model.h5",
+      "source_url": "https://github.com/lyotvincent/CRISPR-M/raw/6ade4696e287c155deaf549c1d3ad9f9476519e5/test/7visualization/tcrispr_model.h5",
+      "bytes": 20828208,
+      "sha256": "9d6c307c26930e10cec38d5508069311f2e868716f9a027ce8da47cf564a7e3e",
+      "local_path_at_screening": "/home/claude/untrusted_weights/lyotvincent_CRISPR-M/test/7visualization/tcrispr_model.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m0.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m0.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m0.h5",
+      "bytes": 1029840,
+      "sha256": "a81f5433f7e0b3b3e15c07a3285de2f91546b63f285fc3c7d88fc89e3f3e66bf",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m0.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m1.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m1.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m1.h5",
+      "bytes": 1029840,
+      "sha256": "2d178fad05438a98e6907e8af3d89201331ccb7160ffb9e25ca519dc58ef5fe1",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m1.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m2.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m2.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m2.h5",
+      "bytes": 1029840,
+      "sha256": "a1c246d265ee5cc1f7d74a50bd075357c445188e2cee8d41ed7d05a018d489b2",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m2.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m3.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m3.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m3.h5",
+      "bytes": 1029840,
+      "sha256": "6a0b2180102755bb95c09a0935428804538481151cbf85c21b0ee63a71bf3bc6",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m3.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m4.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m4.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m4.h5",
+      "bytes": 1029840,
+      "sha256": "58c463cc4aeb05dd59c9b07232d8543b85c555c04751061edafc7d4a6d75e26f",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m4.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m5.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m5.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m5.h5",
+      "bytes": 1029840,
+      "sha256": "120fa81b2c76f585f872ebf93607c78c63f3d50e99ee3ddae205954893497549",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m5.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m6.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m6.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m6.h5",
+      "bytes": 1029840,
+      "sha256": "b7aa184091f494bb1079ed9c84eabb67378d26ef037c1ec445b336e9c62954cf",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m6.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m7.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m7.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m7.h5",
+      "bytes": 1029840,
+      "sha256": "c57732c111ebadf22cfe8126b2107e3b715ab14e37aa503ca8b57f850174b66d",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m7.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m8.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m8.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m8.h5",
+      "bytes": 1029840,
+      "sha256": "31b81aaadfb123038e6fa48f0dcdfcfd2700466bdc7c2f66d2f5564dce0154c3",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m8.h5"
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:model/m9.h5",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "model/m9.h5",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/model/m9.h5",
+      "bytes": 1029840,
+      "sha256": "337829a14cd314758b7fb8b6814adf8bac69e7a83dbe0b1f3ac04a77f83bf46b",
+      "local_path_at_screening": "/home/claude/untrusted_weights/yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m9.h5"
+    }
+  ],
+  "companions": [
+    {
+      "key": "JasonLinjc/CRISPR-Net:code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_structure.json",
+      "repo": "JasonLinjc/CRISPR-Net",
+      "commit": "0843c485b1d476f899bedb93a7dd2df42547c1e1",
+      "path_in_repo": "code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_structure.json",
+      "source_url": "https://github.com/JasonLinjc/CRISPR-Net/raw/0843c485b1d476f899bedb93a7dd2df42547c1e1/code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_structure.json",
+      "purpose": "architecture published beside the weights; the class A reference for this artifact",
+      "sha256": "266ef89c167fbcd913e33c918fed3027eca679198947fa1223521d46fd241ef4",
+      "bytes": 7263
+    },
+    {
+      "key": "JasonLinjc/CRISPR-Net:results/CRISPR_net_results.csv",
+      "repo": "JasonLinjc/CRISPR-Net",
+      "commit": "0843c485b1d476f899bedb93a7dd2df42547c1e1",
+      "path_in_repo": "results/CRISPR_net_results.csv",
+      "source_url": "https://github.com/JasonLinjc/CRISPR-Net/raw/0843c485b1d476f899bedb93a7dd2df42547c1e1/results/CRISPR_net_results.csv",
+      "purpose": "the authors' own published inputs and scores, used by validation/crispr_net_published.py",
+      "sha256": "f64f2765db9094ddf595445e4ac1b6b720f098f6887e1b016dedf279a093da7b",
+      "bytes": 375
+    },
+    {
+      "key": "LQYoLH/CnnCrispr:CnnCrispr_final/input_example.txt",
+      "repo": "LQYoLH/CnnCrispr",
+      "commit": "d11ee9a1cc075446ee1a1890fb5f88840167f200",
+      "path_in_repo": "CnnCrispr_final/input_example.txt",
+      "source_url": "https://github.com/LQYoLH/CnnCrispr/raw/d11ee9a1cc075446ee1a1890fb5f88840167f200/CnnCrispr_final/input_example.txt",
+      "purpose": "published inputs",
+      "sha256": "d9303f6e4cdccc6d70d4cd0f994dae099102525855a51d3467183590f67cf4b8",
+      "bytes": 568
+    },
+    {
+      "key": "LQYoLH/CnnCrispr:CnnCrispr_final/output_example.txt",
+      "repo": "LQYoLH/CnnCrispr",
+      "commit": "d11ee9a1cc075446ee1a1890fb5f88840167f200",
+      "path_in_repo": "CnnCrispr_final/output_example.txt",
+      "source_url": "https://github.com/LQYoLH/CnnCrispr/raw/d11ee9a1cc075446ee1a1890fb5f88840167f200/CnnCrispr_final/output_example.txt",
+      "purpose": "published outputs",
+      "sha256": "869d7338c7f237c513f51e1045b1ac820db78231e4354359b6d89df5170798c6",
+      "bytes": 372
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:input_example/test_pos.csv",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "input_example/test_pos.csv",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/input_example/test_pos.csv",
+      "purpose": "published inputs",
+      "sha256": "09d16014c12e92c52baa3ae72fc2c433ddd674b655492230777d30d02a90a560",
+      "bytes": 11045
+    },
+    {
+      "key": "yuuuuzhang/DL-CRISPR_offtarget_prediction:output/pred_results.csv",
+      "repo": "yuuuuzhang/DL-CRISPR_offtarget_prediction",
+      "commit": "ef228e65f1567c337956fe31d0f2bac31eb494a5",
+      "path_in_repo": "output/pred_results.csv",
+      "source_url": "https://github.com/yuuuuzhang/DL-CRISPR_offtarget_prediction/raw/ef228e65f1567c337956fe31d0f2bac31eb494a5/output/pred_results.csv",
+      "purpose": "published outputs",
+      "sha256": "bcdc9384e163b4bda8f7bfbc2b166c57b2bfd839de5ae386fbfae996359bd8a4",
+      "bytes": 6947
+    },
+    {
+      "key": "JasonLinjc/CRISPR-Net:code/aggregate_models/CRISPR_Net_model.json",
+      "repo": "JasonLinjc/CRISPR-Net",
+      "commit": "0843c485b1d476f899bedb93a7dd2df42547c1e1",
+      "path_in_repo": "code/aggregate_models/CRISPR_Net_model.json",
+      "source_url": "https://github.com/JasonLinjc/CRISPR-Net/raw/0843c485b1d476f899bedb93a7dd2df42547c1e1/code/aggregate_models/CRISPR_Net_model.json",
+      "purpose": "class A reference paired with CRISPR_Net_weights.h5; the positive control in tests/test_negative_control.py",
+      "sha256": "e2049d74c0c41b5bd1fd5eb612d95522fb8a755fa012896159f7eca20decc8a0",
+      "bytes": 7262
+    }
+  ],
+  "companion_note": "Files that are not trained weights but that the validation in this repository reads: published inputs, published outputs, and architecture specifications stored beside weights. They are fetched and checksummed alongside the artifacts so that a third party can run the validation from the manifest alone.",
+  "companion_count": 7,
+  "digest_note": "Sizes in the per-artifact records come from the screening pass; sizes here were recomputed from the retrieved files and agree with them. build_manifest.py fails rather than overwrites on a size disagreement."
+}

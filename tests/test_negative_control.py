@@ -18,8 +18,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "analysis"))
 from inspect_hdf5 import (inspect, layer_names_from_config,  # noqa: E402
                           PARAMETERLESS, KNOWN_PARAMETRIC)
+from paths import artifact_root  # noqa: E402
 
-WEIGHTS = "/home/claude/untrusted_weights"
+# Resolved from --artifacts, OFFTARGET_ARTIFACTS or ./artifacts. Populate with
+# harvest/fetch_artifacts.py; the controls skip rather than fail when absent.
+WEIGHTS = artifact_root(required=False) or ""
 
 
 def compare(artifact_path, config_json):
@@ -39,19 +42,19 @@ def config_of(path):
     return cfg
 
 
-A = os.path.join(WEIGHTS, "crispr_net/code/aggregate_models/CRISPR_Net_weights.h5")
-A_CFG = os.path.join(WEIGHTS, "crispr_net/code/aggregate_models/CRISPR_Net_model.json")
-B = os.path.join(WEIGHTS, "LQYoLH_CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_model.h5")
-C = os.path.join(WEIGHTS, "yuuuuzhang_DL-CRISPR_offtarget_prediction/model/m0.h5")
+A = os.path.join(WEIGHTS, "JasonLinjc/CRISPR-Net/code/aggregate_models/CRISPR_Net_weights.h5")
+A_CFG = os.path.join(WEIGHTS, "JasonLinjc/CRISPR-Net/code/aggregate_models/CRISPR_Net_model.json")
+B = os.path.join(WEIGHTS, "LQYoLH/CnnCrispr/CnnCrispr_final/Model_save/CnnCrispr_model.h5")
+C = os.path.join(WEIGHTS, "yuuuuzhang/DL-CRISPR_offtarget_prediction/model/m0.h5")
 
 
 def available(*paths):
-    return all(os.path.exists(p) for p in paths)
+    return bool(WEIGHTS) and all(os.path.exists(p) for p in paths)
 
 
 pytestmark = pytest.mark.skipif(
     not available(A, A_CFG, B, C),
-    reason="the demonstration corpus is not present in this checkout",
+    reason="artifacts absent; run harvest/fetch_artifacts.py --artifacts ./artifacts",
 )
 
 

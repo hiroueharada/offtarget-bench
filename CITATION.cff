@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its records, please cite the article below."
+title: "offtarget-bench: verifying published model weights by inspection without execution"
+abstract: >-
+  A workflow and reporting standard for establishing, without the original
+  authors and without executing the artifact, whether published trained weights
+  correspond to the architecture a publication describes.
+type: software
+authors:
+  - family-names: Harada
+    given-names: Hiroue
+    orcid: "https://orcid.org/0009-0005-0449-3724"
+    affiliation: "Kaishi Professional University; Gruff, Inc."
+repository-code: "https://github.com/hiroueharada/offtarget-bench"
+license: MIT
+license-url: "https://github.com/hiroueharada/offtarget-bench/blob/main/LICENSE"
+version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25554163
+    description: Versioned archive of the project repository
+keywords:
+  - reproducibility
+  - trained weights
+  - model provenance
+  - artifact verification
+  - research software
+preferred-citation:
+  type: article
+  title: "Verifying published model weights by inspection without execution"
+  authors:
+    - family-names: Harada
+      given-names: Hiroue
+      orcid: "https://orcid.org/0009-0005-0449-3724"
+  year: 2026

@@ -16,11 +16,12 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "analysis"))
 from run_keras_model import Model  # noqa: E402
+from paths import artifact_root  # noqa: E402
 
 
 def main(argv):
-    repo = argv[1] if len(argv) > 1 else \
-        "/home/claude/untrusted_weights/LQYoLH_CnnCrispr/CnnCrispr_final"
+    repo = argv[1] if len(argv) > 1 else os.path.join(
+        artifact_root(), "LQYoLH", "CnnCrispr", "CnnCrispr_final")
     rows = [l.strip().split(",") for l in
             open(os.path.join(repo, "input_example.txt"), encoding="utf-8")
             if l.strip()]
