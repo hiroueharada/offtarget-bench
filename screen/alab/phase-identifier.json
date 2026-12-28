@@ -36,5 +36,23 @@
       "note": "Carries its own model_config. Screened under protocol/checkpoint-screen.md.",
       "output_classes": 28
     }
-  ]
+  ],
+  "deposit_check": {
+    "checked": "2026-12-29",
+    "source": "article of record, PMC10700133, data and code availability statements",
+    "deposited": "refined XRD patterns per successful synthesis, with structure files, refined with and without manual intervention; in Supplementary Information",
+    "code_repositories": [
+      "mattmcdermott/novel-materials-screening",
+      "CederGroupHub/SynthesisSimilarity",
+      "CederGroupHub/s4",
+      "njszym/XRD-AutoAnalyzer",
+      "njszym/ARROWS"
+    ],
+    "external_deposits": "none named; no figshare or Zenodo",
+    "campaign_model_weights": "not stated as deposited in any named location",
+    "per_sample_classification_outputs": "not described as a deposit; Supplementary zip not opened here",
+    "active_learning_decision_record": "not described as a deposit",
+    "verdict": "G2, reason POLICY-NONE",
+    "note": "The deposit carries the output of the contested computation (refined patterns) and not its input (measured patterns, deciding model)."
+  }
 }

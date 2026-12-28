@@ -1,7 +1,7 @@
 # Sufficiency-claim reconstruction screen
 
 **Status:** design draft — NOT frozen
-**Version:** 0.2
+**Version:** 0.3
 **Applies to:** nothing yet. No campaign has been screened under a frozen protocol.
 **Series position:** Paper II. See `SERIES.md`.
 
@@ -119,13 +119,36 @@ On present evidence the artifact that applied the criterion is therefore not amo
 deposited artifacts, and the classification cannot be recomputed however sound the
 deposited checkpoints are. The reason recorded is `POLICY-NONE`, not `INPUT-FIGURE`.
 
-This finding is provisional and its negative is not established. What has been checked is
-the analyser repository and the data and code availability statements as reported by
-secondary sources. The Nature article's statements have not been read verbatim — a fetch of
-the article failed — and any supplementary or figshare deposit they name has not been
-enumerated. Until both are done, the claim is that the deciding artifact was not found
-where the record points, not that it was not deposited. §12 applies: this is a statement
-about a record, not about the operators.
+The article's own availability statements, read from the version of record, settle the
+part of this that can be settled. Data availability states that all data generated during
+the study are in the Supplementary Information, and describes that as refined XRD patterns
+for each successful synthesis with their structure files, including patterns for reported
+successes refined both with and without manual intervention. Code availability names five
+repositories — target screening, precursor selection, temperature selection, XRD analysis
+and active learning — and links the XRD analysis repository for its methods. No figshare or
+Zenodo deposit is named anywhere. The trained weights used for this campaign are not
+stated as deposited in any of them, and the per-sample classification outputs and the
+active-learning decision record are not described as deposits either.
+
+What the deposit contains is therefore the **output** of the computation whose correctness
+was contested, and not its input. The refined patterns are the product of the automated
+Rietveld step the critique identified as unreliable. A third party can see what the
+pipeline concluded and cannot recompute it, because neither the measured patterns it
+consumed nor the model that classified them is there. That is a sufficient explanation for
+why the outside re-analysis proceeded by digitising published data, and it does not
+require either party's account to be doubted.
+
+One limit remains. The Supplementary Information includes a zip that has not been opened
+here, so the statement that per-sample classification outputs are absent rests on the
+availability statement's description rather than on inspection of the archive. The
+statement about the model weights does not depend on it: they are not claimed as deposited
+anywhere, and the one repository linked for XRD analysis carries no checkpoint whose output
+dimension matches the campaign.
+
+§12 applies throughout: this is a statement about a record, not about the operators.
+Depositing patterns refined both with and without manual intervention is careful practice
+on exactly the claim — 41 targets or 43 — where the distinction matters, and is recorded
+here as such.
 
 The case is also the clearest available illustration of §9. Paper I's screen returns
 `match` on every artifact it can reach here, and Paper II's question still cannot be
