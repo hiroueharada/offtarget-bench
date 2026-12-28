@@ -1,7 +1,7 @@
 # Sufficiency-claim reconstruction screen
 
 **Status:** design draft — NOT frozen
-**Version:** 0.1
+**Version:** 0.2
 **Applies to:** nothing yet. No campaign has been screened under a frozen protocol.
 **Series position:** Paper II. See `SERIES.md`.
 
@@ -99,11 +99,39 @@ G1 is not a defect. A claim resting on human expert judgment, recorded as such, 
 legitimate scientific claim; it is simply not reconstructible by calculation, and
 separating it from G2 and G3 is the point of counting at all.
 
-G3 is the stage the A-Lab case is expected to occupy, and the expectation is recorded here
-before the screen runs. Its analyser is published and its refined patterns are deposited,
-yet the outside re-analysis still proceeded by digitising published data. Whether that
-reflects what the deposit contains, or a choice by the re-analysts, is an open question
-this screen must settle from the deposit itself rather than from either party's account.
+G3 was the stage the A-Lab case was expected to occupy, and the expectation is recorded
+here because it was wrong. Its analyser is published and its refined patterns are
+deposited, yet the outside re-analysis still proceeded by digitising published data, and
+the open question was whether that reflected the deposit or a choice by the re-analysts.
+
+A first pass on the deposit, 2026-12-29, puts the case at G2 instead, for a reason not
+anticipated. The published analyser repository carries three trained phase-identification
+checkpoints. All three were screened under Paper I's protocol: each carries its own
+`model_config`, each is class A, and each reports `match`. Their own integrity is not in
+question. But they classify into 56, 28 and 28 output classes respectively, so they encode
+different chemical spaces, and the repository records no correspondence between any of them
+and the campaign: it names no model version for the campaign's publication, and carries
+neither the campaign's input patterns nor its per-sample classification outputs. The
+campaign spanned 58 targets across oxides and phosphates, which no 56-class or 28-class
+space covers.
+
+On present evidence the artifact that applied the criterion is therefore not among the
+deposited artifacts, and the classification cannot be recomputed however sound the
+deposited checkpoints are. The reason recorded is `POLICY-NONE`, not `INPUT-FIGURE`.
+
+This finding is provisional and its negative is not established. What has been checked is
+the analyser repository and the data and code availability statements as reported by
+secondary sources. The Nature article's statements have not been read verbatim — a fetch of
+the article failed — and any supplementary or figshare deposit they name has not been
+enumerated. Until both are done, the claim is that the deciding artifact was not found
+where the record points, not that it was not deposited. §12 applies: this is a statement
+about a record, not about the operators.
+
+The case is also the clearest available illustration of §9. Paper I's screen returns
+`match` on every artifact it can reach here, and Paper II's question still cannot be
+answered. An artifact can be exactly what it says it is and not be the one that made the
+decision. The two papers ask different questions, and this is what the difference looks
+like on a real campaign.
 
 ## 6. The criterion reference, and what may be compared against it
 

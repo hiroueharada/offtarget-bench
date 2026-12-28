@@ -1,0 +1,40 @@
+{
+  "screened": "2026-12-29",
+  "protocol": "checkpoint-screen.md v0.2",
+  "finding": "All three deposited phase-identification checkpoints are class A and report match. Their output dimensions differ (56, 28, 28), so they encode different chemical spaces. The repository records no correspondence between any of them and the A-Lab campaign, and carries neither its input patterns nor its per-sample classification outputs. The deciding artifact was not found where the record points. The negative is not established: the Nature article's availability statements have not been read verbatim.",
+  "artifacts": [
+    {
+      "artifact": "njszym/XRD-AutoAnalyzer:Example/Model.h5",
+      "sha256": "73d196c995059e68f224476222cff7de054bf9a70b5d96b9cfe22cc606d1dbf9",
+      "bytes": 73277240,
+      "repo": "njszym/XRD-AutoAnalyzer",
+      "commit": "bf32082521e45c0fcf5cf9ae9bd1321e76bf9012",
+      "reference": "A",
+      "verdict": "match",
+      "note": "Carries its own model_config. Screened under protocol/checkpoint-screen.md.",
+      "output_classes": 56
+    },
+    {
+      "artifact": "njszym/XRD-AutoAnalyzer:PDF_Example/Models/XRD_Model.h5",
+      "sha256": "ffa81ff18aedc2597f1a989e314f904947d17c9363e9e4ba5d5fbc8a263492fb",
+      "bytes": 73142840,
+      "repo": "njszym/XRD-AutoAnalyzer",
+      "commit": "bf32082521e45c0fcf5cf9ae9bd1321e76bf9012",
+      "reference": "A",
+      "verdict": "match",
+      "note": "Carries its own model_config. Screened under protocol/checkpoint-screen.md.",
+      "output_classes": 28
+    },
+    {
+      "artifact": "njszym/XRD-AutoAnalyzer:PDF_Example/Models/PDF_Model.h5",
+      "sha256": "6488f262053b54bfea61c0da9cf3004b484a169b797ddf0f19acb0acf5907a11",
+      "bytes": 71496144,
+      "repo": "njszym/XRD-AutoAnalyzer",
+      "commit": "bf32082521e45c0fcf5cf9ae9bd1321e76bf9012",
+      "reference": "A",
+      "verdict": "match",
+      "note": "Carries its own model_config. Screened under protocol/checkpoint-screen.md.",
+      "output_classes": 28
+    }
+  ]
+}
