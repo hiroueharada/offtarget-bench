@@ -1,7 +1,7 @@
 # Sufficiency-claim reconstruction screen
 
 **Status:** design draft — NOT frozen
-**Version:** 0.3
+**Version:** 0.4
 **Applies to:** nothing yet. No campaign has been screened under a frozen protocol.
 **Series position:** Paper II. See `SERIES.md`.
 
@@ -99,62 +99,65 @@ G1 is not a defect. A claim resting on human expert judgment, recorded as such, 
 legitimate scientific claim; it is simply not reconstructible by calculation, and
 separating it from G2 and G3 is the point of counting at all.
 
-G3 was the stage the A-Lab case was expected to occupy, and the expectation is recorded
-here because it was wrong. Its analyser is published and its refined patterns are
-deposited, yet the outside re-analysis still proceeded by digitising published data, and
-the open question was whether that reflected the deposit or a choice by the re-analysts.
+**The funnel is assigned per link, not per claim.** The index case forced this revision.
+A sufficiency criterion is usually applied to a quantity that is itself computed, which is
+in turn computed from something else, and the stages reconstruct independently. A-Lab's
+rule reaches G4 — the rule is stated, the value it consumed is deposited, and the
+application can be checked — while every step that produced that value is at G2. Reporting
+one stage for the claim would be false in either direction: "G4" would imply the number
+can be checked, and "G2" would deny that the rule's application can be. A screened claim
+therefore carries a stage for the rule and a stage for each link in the chain beneath it,
+and the reported verdict names both.
 
-A first pass on the deposit, 2026-12-29, puts the case at G2 instead, for a reason not
-anticipated. The published analyser repository carries three trained phase-identification
-checkpoints. All three were screened under Paper I's protocol: each carries its own
-`model_config`, each is class A, and each reports `match`. Their own integrity is not in
-question. But they classify into 56, 28 and 28 output classes respectively, so they encode
-different chemical spaces, and the repository records no correspondence between any of them
-and the campaign: it names no model version for the campaign's publication, and carries
-neither the campaign's input patterns nor its per-sample classification outputs. The
-campaign spanned 58 targets across oxides and phosphates, which no 56-class or 28-class
-space covers.
+G3 was the stage the A-Lab case was expected to occupy. The expectation is recorded here
+because it was wrong twice, and the second correction changed the protocol.
 
-On present evidence the artifact that applied the criterion is therefore not among the
-deposited artifacts, and the classification cannot be recomputed however sound the
-deposited checkpoints are. The reason recorded is `POLICY-NONE`, not `INPUT-FIGURE`.
+The deposit was screened on 2026-12-29 from the archive the article of record serves. What
+it holds is this. The criterion is stated and numeric: Supplementary Note 6 gives a
+stopping criterion of greater than 50% target yield, and Supplementary Note 5 gives a
+second, structural condition under which a synthesis is deemed failed — that all unique
+reaction pathways have been exhausted. The value the rule consumed is deposited:
+`Refinement-Table.xlsx` carries automated weight fractions for all 42 refined targets
+beside manual ones, and for CaFe2P2O9 reads 75.80% against the Note's reported 75%. The
+per-target outcome is deposited too, for all 57 targets.
 
-The article's own availability statements, read from the version of record, settle the
-part of this that can be settled. Data availability states that all data generated during
-the study are in the Supplementary Information, and describes that as refined XRD patterns
-for each successful synthesis with their structure files, including patterns for reported
-successes refined both with and without manual intervention. Code availability names five
-repositories — target screening, precursor selection, temperature selection, XRD analysis
-and active learning — and links the XRD analysis repository for its methods. No figshare or
-Zenodo deposit is named anywhere. The trained weights used for this campaign are not
-stated as deposited in any of them, and the per-sample classification outputs and the
-active-learning decision record are not described as deposits either.
+So the rule's application can be checked. It is not CRIT-PROSE and it is not INPUT-NONE.
+On the rule alone the case reaches G4, which is further than the first pass concluded and
+further than this protocol expected.
 
-What the deposit contains is therefore the **output** of the computation whose correctness
-was contested, and not its input. The refined patterns are the product of the automated
-Rietveld step the critique identified as unreliable. A third party can see what the
-pipeline concluded and cannot recompute it, because neither the measured patterns it
-consumed nor the model that classified them is there. That is a sufficient explanation for
-why the outside re-analysis proceeded by digitising published data, and it does not
-require either party's account to be doubted.
+Nothing beneath the rule reconstructs. The measured diffraction patterns are absent in
+every form; the per-target refinements are deposited as PDF, JPG and PNG images.
+The weight fraction is the output of a reinforcement-learning Rietveld agent — a PPO
+actor-critic with two hidden layers of 64 neurons wrapping GSAS-II, described in
+Supplementary Note 2 — whose weights are not deposited. Its input is a phase prediction
+from a CNN that cannot be identified, as `screen/alab/phase-identifier.json` records. The
+CNN's training set was itself corrected by an ensemble of four graph networks under Monte
+Carlo dropout, also not deposited. Four computational stages separate a diffraction
+measurement from the word Success, and three of them cannot be recomputed by anyone.
 
-One limit remains. The Supplementary Information includes a zip that has not been opened
-here, so the statement that per-sample classification outputs are absent rests on the
-availability statement's description rather than on inspection of the archive. The
-statement about the model weights does not depend on it: they are not claimed as deposited
-anywhere, and the one repository linked for XRD analysis carries no checkpoint whose output
-dimension matches the campaign.
+That is why the case needed the per-link funnel of §5, and it is the protocol's first
+finding: a sufficiency claim is not one reconstruction problem but a chain of them, and a
+single verdict over the chain misreports it whichever way it is rounded.
 
-§12 applies throughout: this is a statement about a record, not about the operators.
-Depositing patterns refined both with and without manual intervention is careful practice
-on exactly the claim — 41 targets or 43 — where the distinction matters, and is recorded
-here as such.
+One further observation belongs in the record. The archive has been amended at least twice
+since publication and declares none of it. Its internal file timestamps fall in 2023-04
+(79 files), 2023-05 (4), 2024-04 (125), 2024-12 (2) and 2025-06 (90). The article appeared
+2023-11-29 and was corrected 2026-01-19. The `Manual_Refinement_Results` tree is dated
+2024-04, after the March 2024 critique; the comparison table and the synthesis-results file
+are dated 2025-06. The material that makes the rule's application checkable at all is
+therefore material added after publication, and a reader cannot tell which parts of the
+deposit stood at publication and which arrived in response to criticism, because nothing in
+the archive says.
 
-The case is also the clearest available illustration of §9. Paper I's screen returns
-`match` on every artifact it can reach here, and Paper II's question still cannot be
-answered. An artifact can be exactly what it says it is and not be the one that made the
-decision. The two papers ask different questions, and this is what the difference looks
-like on a real campaign.
+This is a finding about declaration, not about substance. Retaining automated and manual
+refinements side by side, and continuing to deposit, is careful practice on exactly the
+claim — 41 targets or 43 — where the distinction decides the number, and §12 requires it be
+recorded as such. What is missing is a statement of when each part arrived. The generalised
+observation is that a deposit is a moving object with no version history, so "the published
+record" is not a fixed thing a third party can name, and a screen must state the date and
+digest of the archive it examined. This screen does: sha256
+717c4b558eb8ab52ed54c76bf3666c115db33b765d7273236778c99e40c691ad, 29,664,841 bytes,
+retrieved 2026-12-29.
 
 ## 6. The criterion reference, and what may be compared against it
 

@@ -1,0 +1,82 @@
+{
+  "screened": "2026-12-29",
+  "unit": "A-Lab campaign sufficiency claims",
+  "deposit": {
+    "source": "Nature 41586_2023_6734_MOESM3_ESM.zip, retrieved via the article of record",
+    "sha256": "717c4b558eb8ab52ed54c76bf3666c115db33b765d7273236778c99e40c691ad",
+    "bytes": 29664841,
+    "files": 600,
+    "composition": {
+      "cif": 168,
+      "png": 84,
+      "jpg": 80,
+      "pdf": 4,
+      "xlsx": 2,
+      "csv": 2
+    }
+  },
+  "criterion": {
+    "stated": true,
+    "text": "stopping criterion of > 50% target yield",
+    "location": "Supplementary Information, Supplementary Note 6",
+    "machine_readable": true,
+    "note": "A second, structural stopping condition also applies: a synthesis is deemed failed once all unique reaction pathways are exhausted (Supplementary Note 5)."
+  },
+  "criterion_input": {
+    "deposited": true,
+    "where": "Refinement-Table.xlsx, automated weight fractions for 42 refined targets, beside manual ones",
+    "example": "CaFe2P2O9 automated 75.80% (Rwp 2.34%), manual 72.32% (Rwp 2.44%); SI reports 75% yield",
+    "recomputable": false,
+    "why_not": "The measured diffraction patterns are not deposited in any form; per-target refinements appear as PDF, JPG and PNG images. The automated weight fraction is the output of a reinforcement-learning Rietveld agent (PPO actor-critic, two hidden layers of 64 neurons, wrapping GSAS-II; Supplementary Note 2) whose weights are not deposited, and the phase predictions it starts from come from a CNN that cannot be identified (see phase-identifier.json)."
+  },
+  "outcome_classification": {
+    "deposited": true,
+    "where": "20230502 Synthesis Results with Recipes.csv, 57 targets",
+    "values": {
+      "Success": 33,
+      "Success (offline)": 2,
+      "Partial": 7,
+      "Failed": 15
+    }
+  },
+  "decision_chain": [
+    {
+      "step": "lattice correction of DFT structures for the training set",
+      "artifact": "ensemble of E3NN, GATGNN, CrysXPP, ElemNet with Monte Carlo dropout",
+      "deposited": false
+    },
+    {
+      "step": "phase identification",
+      "artifact": "XRD-AutoAnalyzer CNN",
+      "deposited": "not identifiable"
+    },
+    {
+      "step": "weight fraction",
+      "artifact": "PPO actor-critic Rietveld agent over GSAS-II",
+      "deposited": false
+    },
+    {
+      "step": "sufficiency verdict",
+      "artifact": "the > 50% yield rule",
+      "deposited": true
+    }
+  ],
+  "amendments": {
+    "declared_in_deposit": false,
+    "evidence": "file timestamps inside the archive only",
+    "timeline": {
+      "2023-04": 79,
+      "2023-05": 4,
+      "2024-04": 125,
+      "2024-12": 2,
+      "2025-06": 90
+    },
+    "note": "The article was published 2023-11-29 and corrected 2026-01-19. The Manual_Refinement_Results tree is dated 2024-04, after the March 2024 critique; Refinement-Table.xlsx and the synthesis-results CSV are dated 2025-06. A reader cannot tell from the deposit which material was present at publication and which was added in response to criticism, because the archive carries no amendment record."
+  },
+  "verdict": {
+    "criterion_level": "determined — the rule is stated and the value it consumed is deposited, so its application can be checked",
+    "chain_level": "not determined — no step below the rule can be recomputed",
+    "qualification": "The material that makes the criterion-level check possible was added to the deposit after publication and is not declared as an amendment."
+  },
+  "conduct": "Screened on the record, not on the dispute. This project asserts nothing about whether the compounds were new. Depositing automated and manual refinements side by side, and retaining both, is careful practice on precisely the claim where the distinction matters, and is recorded as such."
+}
