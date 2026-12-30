@@ -43,6 +43,19 @@ FAMILY_MARKERS = {
 
 
 def keys_with_torch(path: Path) -> list[tuple[str, str]] | None:
+    """Read the checkpoint by loading it. Opt-in only, and outside R2.
+
+    This path recovers tensor shapes, which the archive reader does not. It also
+    deserialises an object of unverified provenance, which is the thing requirement
+    R2 forbids: an artifact must not be given the chance to act during the procedure
+    meant to establish what it is. weights_only=True narrows what a hostile file can
+    do; it does not make the file inert, and it loads a modelling framework the
+    method otherwise does without.
+
+    It is therefore never the default and never used by the screen. A verdict
+    obtained this way must be recorded as having been, because its evidence was
+    gathered under weaker conditions than the rest.
+    """
     try:
         import torch
     except ImportError:
@@ -110,17 +123,30 @@ def main() -> int:
         help="A key prefix the published architecture should have. Repeatable.",
     )
     parser.add_argument("--json", type=Path, help="Write the key list here.")
+    parser.add_argument(
+        "--with-torch",
+        action="store_true",
+        help=(
+            "Read the checkpoint by loading it with PyTorch instead of disassembling "
+            "its archive. This recovers tensor shapes and deserialises an artifact of "
+            "unverified provenance, which requirement R2 forbids. Off by default; the "
+            "screen never uses it, and a verdict obtained with it must say so."
+        ),
+    )
     args = parser.parse_args()
 
     if not args.checkpoint.is_file():
         print(f"no such file: {args.checkpoint}", file=sys.stderr)
         return 2
 
-    entries = keys_with_torch(args.checkpoint)
-    source = "torch"
-    if entries is None:
+    if args.with_torch:
+        entries = keys_with_torch(args.checkpoint)
+        if entries is None:
+            raise SystemExit("--with-torch given but PyTorch is not installed")
+        source = "torch.load (OUTSIDE R2: the artifact was deserialised)"
+    else:
         entries = keys_from_archive(args.checkpoint)
-        source = "archive pickle (PyTorch not installed)"
+        source = "archive pickle, not unpickled"
 
     keys = [k for k, _ in entries]
     print(f"Checkpoint: {args.checkpoint}")

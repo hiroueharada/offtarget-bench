@@ -14,7 +14,7 @@ authors:
 repository-code: "https://github.com/hiroueharada/offtarget-bench"
 license: MIT
 license-url: "https://github.com/hiroueharada/offtarget-bench/blob/main/LICENSE"
-version: 1.0.0
+version: 1.0.1
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25554163

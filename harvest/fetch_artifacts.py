@@ -23,6 +23,7 @@ import json
 import os
 import shutil
 import subprocess
+import time
 import sys
 from collections import defaultdict
 
@@ -42,20 +43,70 @@ def run(cmd: list[str], **kw) -> subprocess.CompletedProcess:
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
 
 
+def run_with_retry(cmd: list[str], what: str, attempts: int = 3) -> subprocess.CompletedProcess:
+    """Run a git command, retrying what is worth retrying and reporting what is not.
+
+    Unauthenticated git operations are rate limited per client address, and a CI
+    runner shares its address with everything else on that host, so a clone that
+    works from a workstation can fail in a hosted job. A retry with a pause
+    distinguishes that from a commit that is genuinely unreachable. Whatever the
+    outcome, git's own message is printed: a fetch whose failure is discarded turns
+    a diagnosable error into a missing file three steps later.
+    """
+    last = None
+    for attempt in range(1, attempts + 1):
+        last = run(cmd)
+        if last.returncode == 0:
+            return last
+        message = (last.stderr or last.stdout).strip()
+        transient = any(
+            s in message.lower()
+            for s in ("rate limit", "too many requests", "503", "502", "timed out",
+                      "connection reset", "early eof", "remote end hung up",
+                      "could not resolve", "tls", "ssl")
+        )
+        print(f"  {what}: attempt {attempt} of {attempts} failed", file=sys.stderr)
+        for line in message.splitlines()[-3:]:
+            print(f"    {line}", file=sys.stderr)
+        if not transient:
+            break
+        if attempt < attempts:
+            delay = 5 * attempt
+            print(f"    transient; retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
+    return last
+
+
 def fetch_repo(repo: str, commit: str, paths: list[str], cache: str) -> str | None:
     """Clone blobless, check out the recorded commit, return the working tree."""
     work = os.path.join(cache, repo.replace("/", "_"))
+    url = f"https://github.com/{repo}"
     if not os.path.isdir(os.path.join(work, ".git")):
         os.makedirs(os.path.dirname(work), exist_ok=True)
-        r = run(["git", "clone", "--filter=blob:none", "--no-checkout",
-                 f"https://github.com/{repo}", work])
+        r = run_with_retry(
+            ["git", "clone", "--filter=blob:none", "--no-checkout", url, work],
+            f"clone {repo}",
+        )
         if r.returncode != 0:
-            print(f"  clone failed: {r.stderr.strip().splitlines()[-1:]}", file=sys.stderr)
             return None
-    r = run(["git", "-C", work, "fetch", "--filter=blob:none", "origin", commit])
-    r = run(["git", "-C", work, "checkout", commit, "--"] + paths)
+
+    r = run_with_retry(
+        ["git", "-C", work, "fetch", "--filter=blob:none", "origin", commit],
+        f"fetch {repo}@{commit[:8]}",
+    )
     if r.returncode != 0:
-        print(f"  checkout failed: {r.stderr.strip()}", file=sys.stderr)
+        # The commit may still be present from an earlier clone; the checkout decides.
+        print(f"  fetch of {commit[:8]} did not succeed; trying the checkout anyway",
+              file=sys.stderr)
+
+    r = run_with_retry(
+        ["git", "-C", work, "checkout", commit, "--"] + paths,
+        f"checkout {repo}@{commit[:8]}",
+    )
+    if r.returncode != 0:
+        print(f"  {repo}: the recorded commit {commit} could not be checked out. "
+              f"If the repository has been rewritten or withdrawn, the manifest must "
+              f"be amended rather than the commit silently changed.", file=sys.stderr)
         return None
     return work
 

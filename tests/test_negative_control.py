@@ -52,8 +52,24 @@ def available(*paths):
     return bool(WEIGHTS) and all(os.path.exists(p) for p in paths)
 
 
+# Where the caller states that the artifacts are supposed to be present, their
+# absence is a failure rather than a skip. A suite that skips its negative controls
+# reports success while testing nothing, which is the outcome these controls exist
+# to make impossible. Continuous integration sets this; a working copy need not.
+REQUIRE = os.environ.get("OFFTARGET_REQUIRE_ARTIFACTS") == "1"
+PRESENT = available(A, A_CFG, B, C)
+
+if REQUIRE and not PRESENT:
+    missing = [p for p in (A, A_CFG, B, C) if not WEIGHTS or not os.path.exists(p)]
+    raise RuntimeError(
+        "OFFTARGET_REQUIRE_ARTIFACTS=1 but the artifacts are absent, so the negative "
+        "controls would have been skipped. Missing: "
+        + ", ".join(os.path.relpath(p, WEIGHTS) if WEIGHTS else p for p in missing[:4])
+        + ". Run: python3 -I harvest/fetch_artifacts.py --artifacts ./artifacts"
+    )
+
 pytestmark = pytest.mark.skipif(
-    not available(A, A_CFG, B, C),
+    not PRESENT,
     reason="artifacts absent; run harvest/fetch_artifacts.py --artifacts ./artifacts",
 )
 
