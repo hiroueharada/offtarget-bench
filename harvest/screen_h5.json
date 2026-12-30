@@ -46,12 +46,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/CRISPR-BERT:model.py",
+    "reference_function": "build_bert",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 9,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_0.h5",
@@ -73,12 +81,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_1.h5",
@@ -100,12 +116,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_2.h5",
@@ -127,12 +151,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_3.h5",
@@ -154,12 +186,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/BE3/BE3_4.h5",
@@ -181,12 +221,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_1.h5",
@@ -208,12 +256,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_2.h5",
@@ -235,12 +291,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_3.h5",
@@ -262,12 +326,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_4.h5",
@@ -289,12 +361,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/CHANGEseq/CHANGEseq_5.h5",
@@ -316,12 +396,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II5/II5_0.h5",
@@ -343,12 +431,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II5/II5_1.h5",
@@ -370,12 +466,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II5/II5_2.h5",
@@ -397,12 +501,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II5/II5_3.h5",
@@ -424,12 +536,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II5/II5_4.h5",
@@ -451,12 +571,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II6/II6_0.h5",
@@ -478,12 +606,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II6/II6_1.h5",
@@ -505,12 +641,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II6/II6_2.h5",
@@ -532,12 +676,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II6/II6_3.h5",
@@ -559,12 +711,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/II6/II6_4.h5",
@@ -586,12 +746,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_0.h5",
@@ -613,12 +781,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/elevation_6gRNA_wholeDataset/elevation_6gRNA_wholeDataset_1.h5",
@@ -640,12 +816,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/hek/hek_0.h5",
@@ -667,12 +851,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/hek/hek_1.h5",
@@ -694,12 +886,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/hek/hek_2.h5",
@@ -721,12 +921,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/hek/hek_3.h5",
@@ -748,12 +956,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/hek/hek_4.h5",
@@ -775,12 +991,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/k562/k562_0.h5",
@@ -802,12 +1026,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/k562/k562_1.h5",
@@ -829,12 +1061,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/k562/k562_2.h5",
@@ -856,12 +1096,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/k562/k562_3.h5",
@@ -883,12 +1131,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "BrokenStringx/Crispr-sgru:weights/k562/k562_4.h5",
@@ -910,12 +1166,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.5.0",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "BrokenStringx/Crispr-sgru:Train/MODEL.py",
+    "reference_function": "Crispr_SGRU",
+    "declared_parametric": 10,
+    "parametric": 10,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 14,
+    "check_level": "name+shape"
   },
   {
     "artifact": "LQYoLH/CnnCrispr:CnnCrispr_final/Model_save/CnnCrispr_model.h5",
@@ -973,12 +1237,20 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.2.4",
-    "verdict": "undetermined",
+    "verdict": "match",
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json",
+    "reference_file": "LQYoLH/CnnCrispr:CnnCrispr_final/CnnCrispr.py",
+    "reference_function": "CnnCrispr",
+    "declared_parametric": 14,
+    "parametric": 14,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 8,
+    "check_level": "name+shape"
   },
   {
     "artifact": "Peppags/CRISPRont-CRISPRofft:crispr_offt.h5",
@@ -1005,8 +1277,17 @@
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json; three Dense layers the model applies are constructed inside a Lambda, which Keras does not track and a weights-only save does not write, so their absence cannot be read as a defect",
+    "reference_file": "Peppags/CRISPRont-CRISPRofft:crispr_offt_prediction.py",
+    "reference_function": "crispr_offt",
+    "declared_parametric": 11,
+    "parametric": 11,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 9,
+    "check_level": "name+shape",
+    "reason": "UNTRACKED"
   },
   {
     "artifact": "Peppags/CRISPRont-CRISPRofft:crispr_ont.h5",
@@ -1030,8 +1311,17 @@
     "reasons": [
       "REF-NONE"
     ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "reference": "B",
+    "note": "weights only; no architecture carried in the file; screened 2026-12-29 against the repository's own model-definition code at the pinned commit, per screen/classb/references.json; three Dense layers the model applies are constructed inside a Lambda, which Keras does not track and a weights-only save does not write, so their absence cannot be read as a defect",
+    "reference_file": "Peppags/CRISPRont-CRISPRofft:crispr_ont_prediction.py",
+    "reference_function": "crispr_ont",
+    "declared_parametric": 8,
+    "parametric": 8,
+    "missing": [],
+    "extra": [],
+    "shape_checks": 9,
+    "check_level": "name+shape",
+    "reason": "UNTRACKED"
   },
   {
     "artifact": "JasonLinjc/CRISPR-Net:code/aggregate_models/CRISPR_Net_weights.h5",
@@ -1051,12 +1341,16 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.2.4",
-    "verdict": "undetermined",
-    "reasons": [
-      "REF-NONE"
-    ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "verdict": "match",
+    "reference": "external-json",
+    "note": "weights only; no architecture carried in the file; rechecked 2026-12-27 against architecture JSON shipped beside the weights (see crispr-net-recheck.md)",
+    "reference_file": "JasonLinjc/CRISPR-Net:code/aggregate_models/CRISPR_Net_model.json",
+    "reference_sha256": "e2049d74c0c41b5bd1fd5eb612d95522fb8a755fa012896159f7eca20decc8a0",
+    "declared_parametric": 8,
+    "parametric": 8,
+    "missing": [],
+    "extra": [],
+    "check_level": "name"
   },
   {
     "artifact": "JasonLinjc/CRISPR-Net:code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_weights.h5",
@@ -1076,12 +1370,16 @@
     ],
     "optimizer_state": false,
     "keras_version": "2.2.4",
-    "verdict": "undetermined",
-    "reasons": [
-      "REF-NONE"
-    ],
-    "reference": null,
-    "note": "weights only; no architecture carried in the file"
+    "verdict": "match",
+    "reference": "external-json",
+    "note": "weights only; no architecture carried in the file; rechecked 2026-12-27 against architecture JSON shipped beside the weights (see crispr-net-recheck.md)",
+    "reference_file": "JasonLinjc/CRISPR-Net:code/scoring_models/CRISPR_Net_CIRCLE_elevation_SITE_structure.json",
+    "reference_sha256": "266ef89c167fbcd913e33c918fed3027eca679198947fa1223521d46fd241ef4",
+    "declared_parametric": 8,
+    "parametric": 8,
+    "missing": [],
+    "extra": [],
+    "check_level": "name"
   },
   {
     "artifact": "gzrgzx/CRISPR_Data_Imbalance:saved_model/encodedmismatchtype14x231&2&3&4_Listgarten_22gRNAwithoutTsai.pkl+CrisprDNT_ADASYN.h5",
